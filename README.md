@@ -14,7 +14,7 @@ x install systemd
 
 ## Code insight
 
-Total: **1,197,312** lines of code across **4528** files in the top 5 languages.
+Total: **1,197,313** lines of code across **4528** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,075 · **Forks**: 4,872 · **Open issues**: 14,828 · **Contributors**: 2,702
+- **Stars**: 17,077 · **Forks**: 4,873 · **Open issues**: 14,831 · **Contributors**: 2,703
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 25856 · **Open PRs**: 546 · **Closed issues**: 11965 · **Open issues**: 2863 · **Commits**: 95071
+- **Releases**: 173 · **Merged PRs**: 25859 · **Open PRs**: 551 · **Closed issues**: 11966 · **Open issues**: 2865 · **Commits**: 95074
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 5 | 357 | 108 | 45 | 57 | 888 |
-| last60d | 2026-09-30 | 10 | 748 | 159 | 90 | 94 | 2464 |
-| 90d | 2026-08-31 | 18 | 969 | 194 | 132 | 144 | 3159 |
-| last180d | 2026-06-02 | 29 | 1677 | 258 | 288 | 251 | 4975 |
-| 360d | 2025-12-04 | 55 | 3243 | 325 | 607 | 474 | 9227 |
-| last720d | 2024-12-09 | 83 | 5934 | 391 | 1517 | 925 | 17151 |
+| 30d | 2026-10-31 | 5 | 343 | 113 | 43 | 59 | 891 |
+| last60d | 2026-10-01 | 10 | 747 | 163 | 86 | 97 | 2467 |
+| 90d | 2026-09-01 | 18 | 954 | 198 | 127 | 146 | 3162 |
+| last180d | 2026-06-03 | 29 | 1665 | 264 | 283 | 251 | 4978 |
+| 360d | 2025-12-05 | 55 | 3237 | 331 | 604 | 476 | 9230 |
+| last720d | 2024-12-10 | 83 | 5926 | 396 | 1514 | 925 | 17138 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for systemd lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:35:15Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:56:30Z._
