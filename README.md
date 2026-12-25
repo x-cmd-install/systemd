@@ -14,14 +14,14 @@ x install systemd
 
 ## Code insight
 
-Total: **1,220,842** lines of code across **4559** files in the top 5 languages.
+Total: **1,221,972** lines of code across **4559** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 842,350 | 62,841 | 227,933 | 2011 |
+| C | 842,585 | 62,852 | 227,993 | 2011 |
 | Xml | 147,011 | 2,504 | 24,106 | 509 |
 | CHeader | 82,146 | 32,771 | 20,325 | 1504 |
-| Sh | 64,839 | 11,746 | 14,114 | 463 |
+| Sh | 64,905 | 11,740 | 14,121 | 463 |
 | Python | 42,839 | 1,866 | 4,782 | 72 |
 
 ## OpenSSF Scorecard
@@ -43,45 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v259.12` (2026-12-20)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 17,170 · **Forks**: 4,961 · **Open issues**: 14,914 · **Contributors**: 2,746
+- **Stars**: 17,172 · **Forks**: 4,968 · **Open issues**: 14,920 · **Contributors**: 2,746
 
 ## Totals (cumulative)
 
-- **Releases**: 180 · **Merged PRs**: 26127 · **Open PRs**: 596 · **Closed issues**: 12018 · **Open issues**: 2896 · **Commits**: 95869
+- **Releases**: 180 · **Merged PRs**: 26134 · **Open PRs**: 607 · **Closed issues**: 12019 · **Open issues**: 2901 · **Commits**: 95879
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 8 | 301 | 103 | 42 | 64 | 777 |
-| last60d | 2026-10-25 | 12 | 692 | 172 | 89 | 114 | 2432 |
-| 90d | 2026-09-25 | 17 | 1054 | 222 | 135 | 153 | 3454 |
-| last180d | 2026-06-27 | 30 | 1722 | 303 | 287 | 263 | 5352 |
-| 360d | 2025-12-29 | 59 | 3379 | 372 | 612 | 484 | 9841 |
-| last720d | 2025-01-03 | 87 | 6020 | 443 | 1486 | 925 | 17448 |
-
-## Distribution status
-
-Reported by **515** distros on [repology.org](https://repology.org/project/systemd). **24** are ✅ on the latest upstream release, **388** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `263` | ✅ latest |
-| Debian 14 | `262.2` | ⚠️ outdated |
-| Debian 13 | `257.13` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `259.9` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `255.4` | ⚠️ outdated |
-| Arch | `262.3` | ⚠️ outdated |
-| Homebrew | `263` | ✅ latest |
-| Fedora rawhide | `263` | ✅ latest |
-| Nix unstable | `262.2` | ⚠️ outdated |
-| Void | `256.6` | ⚠️ outdated |
-| Alpine edge | `263` | ✅ latest |
-| openSUSE Tumbleweed | `262.2` | ⚠️ outdated |
+| 30d | 2026-11-25 | 8 | 290 | 114 | 39 | 69 | 785 |
+| last60d | 2026-10-26 | 12 | 689 | 183 | 88 | 115 | 2441 |
+| 90d | 2026-09-26 | 17 | 1056 | 233 | 132 | 157 | 3463 |
+| last180d | 2026-06-28 | 29 | 1724 | 313 | 285 | 268 | 5361 |
+| 360d | 2025-12-30 | 59 | 3384 | 383 | 611 | 489 | 9850 |
+| last720d | 2025-01-04 | 87 | 6017 | 454 | 1483 | 928 | 17406 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for systemd lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:52:37Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:51:45Z._
