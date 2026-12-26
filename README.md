@@ -14,14 +14,14 @@ x install systemd
 
 ## Code insight
 
-Total: **1,221,972** lines of code across **4559** files in the top 5 languages.
+Total: **1,221,413** lines of code across **4555** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 842,585 | 62,852 | 227,993 | 2011 |
+| C | 842,103 | 62,809 | 227,877 | 2009 |
 | Xml | 147,011 | 2,504 | 24,106 | 509 |
-| CHeader | 82,146 | 32,771 | 20,325 | 1504 |
-| Sh | 64,905 | 11,740 | 14,121 | 463 |
+| CHeader | 82,079 | 32,757 | 20,303 | 1502 |
+| Sh | 64,915 | 11,744 | 14,123 | 463 |
 | Python | 42,839 | 1,866 | 4,782 | 72 |
 
 ## OpenSSF Scorecard
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,172 · **Forks**: 4,968 · **Open issues**: 14,920 · **Contributors**: 2,746
+- **Stars**: 17,177 · **Forks**: 4,969 · **Open issues**: 14,922 · **Contributors**: 2,748
 
 ## Totals (cumulative)
 
-- **Releases**: 180 · **Merged PRs**: 26134 · **Open PRs**: 607 · **Closed issues**: 12019 · **Open issues**: 2901 · **Commits**: 95879
+- **Releases**: 180 · **Merged PRs**: 26138 · **Open PRs**: 614 · **Closed issues**: 12019 · **Open issues**: 2903 · **Commits**: 95892
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 8 | 290 | 114 | 39 | 69 | 785 |
-| last60d | 2026-10-26 | 12 | 689 | 183 | 88 | 115 | 2441 |
-| 90d | 2026-09-26 | 17 | 1056 | 233 | 132 | 157 | 3463 |
-| last180d | 2026-06-28 | 29 | 1724 | 313 | 285 | 268 | 5361 |
-| 360d | 2025-12-30 | 59 | 3384 | 383 | 611 | 489 | 9850 |
-| last720d | 2025-01-04 | 87 | 6017 | 454 | 1483 | 928 | 17406 |
+| 30d | 2026-11-26 | 8 | 283 | 119 | 38 | 70 | 798 |
+| last60d | 2026-10-27 | 12 | 682 | 189 | 88 | 117 | 2454 |
+| 90d | 2026-09-27 | 17 | 1043 | 239 | 131 | 155 | 3476 |
+| last180d | 2026-06-29 | 29 | 1717 | 320 | 281 | 270 | 5374 |
+| 360d | 2025-12-31 | 59 | 3382 | 390 | 608 | 488 | 9863 |
+| last720d | 2025-01-05 | 87 | 6021 | 461 | 1482 | 928 | 17369 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for systemd lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:51:45Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:32:18Z._
