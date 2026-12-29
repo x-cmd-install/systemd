@@ -1,0 +1,218 @@
+about:
+  description: "The systemd System and Service Manager "
+  license: GPL-2.0
+  homepage: https://systemd.io
+  head: 3d89441
+  archived: false
+  latestVersion: "v259.12"
+  latestRelease: "v259.12"
+  latestPrerelease: "v263-rc3"
+  collectedAt: 2026-12-29T07:37:58Z
+timeline:
+  created: 2015-03-25
+  lastCommit: 2026-12-29
+  lastVersion: 2026-12-20
+  lastRelease: 2026-12-20
+  lastPrerelease: 2026-12-11
+popularity:
+  star: 17185
+  watcher: 340
+  fork: 4987
+  release: 180
+  contributor: 2756
+  pullRequest: 30513
+  issue: 14934
+language:
+  C: 49247933
+  Shell: 3973474
+  Python: 2414118
+  Meson: 604117
+  Rust: 231443
+  SmPL: 34574
+  HTML: 23536
+  Starlark: 20840
+  C++: 14812
+  Awk: 3553
+  Emacs Lisp: 1499
+  Vim Script: 825
+  GDB: 92
+  sed: 72
+totalBytes: 56570888
+recent:
+  last30d:
+    since: 2026-11-29
+    release: 7
+    mergedPR: 271
+    openPR: 117
+    closedIssue: 36
+    openIssue: 69
+    commit: 609
+  last60d:
+    since: 2026-10-30
+    release: 12
+    mergedPR: 660
+    openPR: 194
+    closedIssue: 87
+    openIssue: 122
+    commit: 1871
+  last90d:
+    since: 2026-09-30
+    release: 17
+    mergedPR: 1052
+    openPR: 243
+    closedIssue: 133
+    openIssue: 158
+    commit: 3377
+  last180d:
+    since: 2026-07-02
+    release: 29
+    mergedPR: 1704
+    openPR: 326
+    closedIssue: 280
+    openIssue: 271
+    commit: 5222
+  last360d:
+    since: 2026-01-03
+    release: 59
+    mergedPR: 3391
+    openPR: 398
+    closedIssue: 606
+    openIssue: 494
+    commit: 9804
+  last720d:
+    since: 2025-01-08
+    release: 87
+    mergedPR: 5993
+    openPR: 469
+    closedIssue: 1476
+    openIssue: 933
+    commit: 17323
+total:
+  release: 180
+  mergedPR: 26162
+  openPR: 622
+  closedIssue: 12026
+  openIssue: 2908
+  commit: 95923
+---
+path: /home/runner/.x-repo/github.com/systemd/systemd
+collectedAt: 2026-12-29T07:39:20Z
+loc:
+  C:
+    code: 842284
+    comments: 62834
+    blanks: 227919
+    files: 2010
+  Xml:
+    code: 146895
+    comments: 2502
+    blanks: 24293
+    files: 509
+  CHeader:
+    code: 82079
+    comments: 32758
+    blanks: 20303
+    files: 1502
+  Sh:
+    code: 65071
+    comments: 11771
+    blanks: 14149
+    files: 465
+  Python:
+    code: 42839
+    comments: 1866
+    blanks: 4782
+    files: 72
+  Meson:
+    code: 16266
+    comments: 866
+    blanks: 1521
+    files: 244
+  Autoconf:
+    code: 11963
+    comments: 2720
+    blanks: 2970
+    files: 231
+  Rust:
+    code: 4896
+    comments: 412
+    blanks: 708
+    files: 31
+  Bitbake:
+    code: 4258
+    comments: 1030
+    blanks: 1040
+    files: 306
+  Json:
+    code: 3115
+    comments: 0
+    blanks: 25
+    files: 108
+  Svg:
+    code: 867
+    comments: 3
+    blanks: 1
+    files: 4
+  Css:
+    code: 528
+    comments: 16
+    blanks: 36
+    files: 1
+  XSL:
+    code: 282
+    comments: 56
+    blanks: 40
+    files: 2
+  AWK:
+    code: 133
+    comments: 11
+    blanks: 10
+    files: 11
+  Html:
+    code: 105
+    comments: 9
+    blanks: 29
+    files: 6
+  Bash:
+    code: 23
+    comments: 15
+    blanks: 8
+    files: 2
+  Ini:
+    code: 22
+    comments: 3
+    blanks: 1
+    files: 2
+  Toml:
+    code: 19
+    comments: 5
+    blanks: 6
+    files: 3
+  ForgeConfig:
+    code: 6
+    comments: 0
+    blanks: 2
+    files: 1
+  Yaml:
+    code: 5
+    comments: 3
+    blanks: 2
+    files: 1
+  Markdown:
+    code: 0
+    comments: 16954
+    blanks: 4316
+    files: 99
+  Text:
+    code: 0
+    comments: 285683
+    blanks: 55900
+    files: 50
+total:
+  code: 1222990
+  comments: 420188
+  blanks: 358320
+  files: 5660
+---
+
+---
