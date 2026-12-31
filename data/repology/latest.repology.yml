@@ -1,36 +1,3 @@
-- repo: ptxdist
-  srcname: systemd
-  visiblename: systemd
-  version: "261.5"
-  origversion: null
-  status: outdated
-  licenses:
-    - GPL-2.0-or-later AND LGPL-2.1-only
-- repo: manjaro_unstable
-  subrepo: core
-  srcname: systemd
-  binname: systemd
-  visiblename: systemd
-  version: "263"
-  origversion: 263-1
-  status: newest
-  summary: system and service manager
-  licenses:
-    - LGPL-2.1-or-later
-    - CC0-1.0
-    - GPL-2.0-or-later
-    - MIT-0
-- repo: manjaro_unstable
-  subrepo: core
-  srcname: systemd
-  binname: systemd-ukify
-  visiblename: systemd-ukify
-  version: "263"
-  origversion: 263-1
-  status: newest
-  summary: Combine kernel and initrd into a signed Unified Kernel Image
-  licenses:
-    - LGPL-2.1-or-later
 - repo: aerynos
   srcname: systemd
   visiblename: systemd
@@ -198,21 +165,6 @@
     - contact@struanrobertson.co.uk
   licenses:
     - LGPL-2.1-or-later
-- repo: aur
-  srcname: systemd-remove-birthdate
-  binname: systemd-remove-birthdate
-  visiblename: systemd-remove-birthdate
-  version: "262.3"
-  origversion: 262.3-1
-  status: outdated
-  summary: system and service manager with birthdate functions removed
-  maintainers:
-    - clfarron4@aur
-  licenses:
-    - CC0-1.0
-    - GPL-2.0-or-later
-    - LGPL-2.1-or-later
-    - MIT-0
 - repo: altsisyphus
   srcname: systemd
   binnames:
@@ -287,20 +239,6 @@
     - LGPLv2.1+
   categories:
     - System/Configuration/Boot and Init
-- repo: aur
-  srcname: systemd-remove-birthdate
-  binname: systemd-remove-birthdate-libs
-  visiblename: systemd-remove-birthdate-libs
-  version: "262.3"
-  origversion: 262.3-1
-  status: outdated
-  summary: systemd client libraries with birthdate functions removed
-  maintainers:
-    - clfarron4@aur
-  licenses:
-    - CC0-1.0
-    - GPL-2.0-or-later WITH Linux-syscall-note
-    - LGPL-2.1-or-later
 - repo: apertis_v2026
   subrepo: v2026/target
   srcname: systemd
@@ -352,16 +290,38 @@
     - mpitt@debian.org
     - sjoerd@debian.org
 - repo: arch
-  subrepo: multilib
-  srcname: lib32-systemd
-  binname: lib32-systemd
-  visiblename: lib32-systemd
+  subrepo: core
+  srcname: systemd
+  binname: systemd
+  visiblename: systemd
   version: "263"
   origversion: 263-1
   status: newest
-  summary: system and service manager (32-bit)
+  summary: system and service manager
   licenses:
     - LGPL-2.1-or-later
+    - CC0-1.0
+    - GPL-2.0-or-later
+    - MIT-0
+- repo: arch
+  subrepo: core
+  srcname: systemd
+  binname: systemd-resolvconf
+  visiblename: systemd-resolvconf
+  version: "263"
+  origversion: 263-1
+  status: newest
+  summary: systemd resolvconf replacement (for use with systemd-resolved)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: gnuguix
+  srcname: systemd-documentation
+  binname: systemd-documentation
+  visiblename: systemd-documentation
+  version: "262.2"
+  origversion: null
+  status: outdated
+  summary: Man pages of systemd
 - repo: arch
   subrepo: core
   srcname: systemd
@@ -371,6 +331,17 @@
   origversion: 263-1
   status: newest
   summary: Combine kernel and initrd into a signed Unified Kernel Image
+  licenses:
+    - LGPL-2.1-or-later
+- repo: arch
+  subrepo: core
+  srcname: systemd
+  binname: systemd-sysvcompat
+  visiblename: systemd-sysvcompat
+  version: "263"
+  origversion: 263-1
+  status: newest
+  summary: sysvinit compat for systemd
   licenses:
     - LGPL-2.1-or-later
 - repo: arch
@@ -389,28 +360,6 @@
 - repo: arch
   subrepo: core
   srcname: systemd
-  binname: systemd-resolvconf
-  visiblename: systemd-resolvconf
-  version: "263"
-  origversion: 263-1
-  status: newest
-  summary: systemd resolvconf replacement (for use with systemd-resolved)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: arch
-  subrepo: core
-  srcname: systemd
-  binname: systemd-sysvcompat
-  visiblename: systemd-sysvcompat
-  version: "263"
-  origversion: 263-1
-  status: newest
-  summary: sysvinit compat for systemd
-  licenses:
-    - LGPL-2.1-or-later
-- repo: arch
-  subrepo: core
-  srcname: systemd
   binname: systemd-tests
   visiblename: systemd-tests
   version: "263"
@@ -420,12 +369,69 @@
   licenses:
     - LGPL-2.1-or-later
 - repo: arch
-  subrepo: core
+  subrepo: multilib
+  srcname: lib32-systemd
+  binname: lib32-systemd
+  visiblename: lib32-systemd
+  version: "263"
+  origversion: 263-1
+  status: newest
+  summary: system and service manager (32-bit)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: arch_testing
+  subrepo: core-testing
+  srcname: systemd
+  binname: systemd-libs
+  visiblename: systemd-libs
+  version: "263"
+  origversion: 263-2
+  status: newest
+  summary: systemd client libraries
+  licenses:
+    - LGPL-2.1-or-later
+    - CC0-1.0
+    - GPL-2.0-or-later WITH Linux-syscall-note
+- repo: arch_testing
+  subrepo: core-testing
+  srcname: systemd
+  binname: systemd-resolvconf
+  visiblename: systemd-resolvconf
+  version: "263"
+  origversion: 263-2
+  status: newest
+  summary: systemd resolvconf replacement (for use with systemd-resolved)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: arch_testing
+  subrepo: core-testing
+  srcname: systemd
+  binname: systemd-sysvcompat
+  visiblename: systemd-sysvcompat
+  version: "263"
+  origversion: 263-2
+  status: newest
+  summary: sysvinit compat for systemd
+  licenses:
+    - LGPL-2.1-or-later
+- repo: arch_testing
+  subrepo: core-testing
+  srcname: systemd
+  binname: systemd-tests
+  visiblename: systemd-tests
+  version: "263"
+  origversion: 263-2
+  status: newest
+  summary: systemd tests
+  licenses:
+    - LGPL-2.1-or-later
+- repo: arch_testing
+  subrepo: core-testing
   srcname: systemd
   binname: systemd
   visiblename: systemd
   version: "263"
-  origversion: 263-1
+  origversion: 263-2
   status: newest
   summary: system and service manager
   licenses:
@@ -433,6 +439,17 @@
     - CC0-1.0
     - GPL-2.0-or-later
     - MIT-0
+- repo: arch_testing
+  subrepo: core-testing
+  srcname: systemd
+  binname: systemd-ukify
+  visiblename: systemd-ukify
+  version: "263"
+  origversion: 263-2
+  status: newest
+  summary: Combine kernel and initrd into a signed Unified Kernel Image
+  licenses:
+    - LGPL-2.1-or-later
 - repo: aur
   srcname: lib32-systemd-git
   binname: lib32-systemd-git
@@ -521,6 +538,35 @@
   maintainers:
     - atsutane@aur
   licenses:
+    - LGPL-2.1-or-later
+- repo: aur
+  srcname: systemd-remove-birthdate
+  binname: systemd-remove-birthdate
+  visiblename: systemd-remove-birthdate
+  version: "262.3"
+  origversion: 262.3-1
+  status: outdated
+  summary: system and service manager with birthdate functions removed
+  maintainers:
+    - clfarron4@aur
+  licenses:
+    - CC0-1.0
+    - GPL-2.0-or-later
+    - LGPL-2.1-or-later
+    - MIT-0
+- repo: aur
+  srcname: systemd-remove-birthdate
+  binname: systemd-remove-birthdate-libs
+  visiblename: systemd-remove-birthdate-libs
+  version: "262.3"
+  origversion: 262.3-1
+  status: outdated
+  summary: systemd client libraries with birthdate functions removed
+  maintainers:
+    - clfarron4@aur
+  licenses:
+    - CC0-1.0
+    - GPL-2.0-or-later WITH Linux-syscall-note
     - LGPL-2.1-or-later
 - repo: aur
   srcname: systemd-remove-birthdate
@@ -647,55 +693,12 @@
     - ioonag@aur
   licenses:
     - LGPL-2.1-or-later
-- repo: vaur
-  srcname: systemd-selinux
-  binname: systemd-ukify-selinux
-  visiblename: systemd-ukify-selinux
-  version: "262.2"
-  origversion: 262.2-1
-  status: outdated
-  summary: Combine kernel and initrd into a signed Unified Kernel Image with SELinux support
-  maintainers:
-    - ioonag@aur
-  licenses:
-    - LGPL-2.1-or-later
-- repo: debian_14
-  subrepo: forky/main
-  srcname: systemd-udeb
-  binnames:
-    - udev-udeb
-    - libudev1-udeb
-  visiblename: systemd-udeb
-  version: "263"
-  origversion: 263-1
-  status: newest
-  maintainers:
-    - pkg-systemd-maintainers@lists.alioth.debian.org
-    - bluca@debian.org
-  categories:
-    - misc
 - repo: conancenter
   srcname: libsystemd
   visiblename: libsystemd
   version: "262.2"
   origversion: null
   status: outdated
-- repo: gentoo
-  srcname: sys-apps/systemd
-  visiblename: sys-apps/systemd
-  version: "261.2"
-  origversion: null
-  status: legacy
-  summary: System and service manager for Linux
-  maintainers:
-    - systemd@gentoo.org
-  licenses:
-    - GPL-2
-    - LGPL-2.1
-    - MIT
-    - public-domain
-  categories:
-    - sys-apps
 - repo: debian_13
   subrepo: trixie/main
   srcname: systemd
@@ -803,17 +806,21 @@
     - sjoerd@debian.org
   categories:
     - admin
-- repo: manjaro_unstable
-  subrepo: core
-  srcname: systemd
-  binname: systemd-resolvconf
-  visiblename: systemd-resolvconf
+- repo: debian_14
+  subrepo: forky/main
+  srcname: systemd-udeb
+  binnames:
+    - udev-udeb
+    - libudev1-udeb
+  visiblename: systemd-udeb
   version: "263"
   origversion: 263-1
   status: newest
-  summary: systemd resolvconf replacement (for use with systemd-resolved)
-  licenses:
-    - LGPL-2.1-or-later
+  maintainers:
+    - pkg-systemd-maintainers@lists.alioth.debian.org
+    - bluca@debian.org
+  categories:
+    - misc
 - repo: debian_unstable
   subrepo: sid/main
   srcname: systemd
@@ -954,35 +961,6 @@
     - bluca@debian.org
   categories:
     - misc
-- repo: manjaro_unstable
-  subrepo: core
-  srcname: systemd
-  binname: systemd-libs
-  visiblename: systemd-libs
-  version: "263"
-  origversion: 263-1
-  status: newest
-  summary: systemd client libraries
-  licenses:
-    - LGPL-2.1-or-later
-    - CC0-1.0
-    - GPL-2.0-or-later WITH Linux-syscall-note
-- repo: gentoo
-  srcname: sys-apps/systemd
-  visiblename: sys-apps/systemd
-  version: "262.3"
-  origversion: null
-  status: outdated
-  summary: System and service manager for Linux
-  maintainers:
-    - systemd@gentoo.org
-  licenses:
-    - GPL-2
-    - LGPL-2.1
-    - MIT
-    - public-domain
-  categories:
-    - sys-apps
 - repo: exherbo
   subrepo: arbor
   srcname: sys-apps/systemd
@@ -1020,28 +998,12 @@
   categories:
     - sys-apps
 - repo: gentoo
-  srcname: sys-apps/systemd
-  visiblename: sys-apps/systemd
-  version: "262.1"
+  srcname: sys-apps/systemd-utils
+  visiblename: sys-apps/systemd-utils
+  version: "262"
   origversion: null
   status: legacy
-  summary: System and service manager for Linux
-  maintainers:
-    - systemd@gentoo.org
-  licenses:
-    - GPL-2
-    - LGPL-2.1
-    - MIT
-    - public-domain
-  categories:
-    - sys-apps
-- repo: gentoo
-  srcname: sys-apps/systemd
-  visiblename: sys-apps/systemd
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: System and service manager for Linux
+  summary: Utilities split out from systemd for OpenRC users
   maintainers:
     - systemd@gentoo.org
   licenses:
@@ -1244,22 +1206,6 @@
   categories:
     - sys-apps
 - repo: gentoo
-  srcname: sys-apps/systemd-utils
-  visiblename: sys-apps/systemd-utils
-  version: "262"
-  origversion: null
-  status: legacy
-  summary: Utilities split out from systemd for OpenRC users
-  maintainers:
-    - systemd@gentoo.org
-  licenses:
-    - GPL-2
-    - LGPL-2.1
-    - MIT
-    - public-domain
-  categories:
-    - sys-apps
-- repo: gentoo
   srcname: sys-apps/systemd
   visiblename: sys-apps/systemd
   version: "262"
@@ -1297,6 +1243,70 @@
   version: "262.2"
   origversion: null
   status: legacy
+  summary: System and service manager for Linux
+  maintainers:
+    - systemd@gentoo.org
+  licenses:
+    - GPL-2
+    - LGPL-2.1
+    - MIT
+    - public-domain
+  categories:
+    - sys-apps
+- repo: gentoo
+  srcname: sys-apps/systemd
+  visiblename: sys-apps/systemd
+  version: "262.3"
+  origversion: null
+  status: outdated
+  summary: System and service manager for Linux
+  maintainers:
+    - systemd@gentoo.org
+  licenses:
+    - GPL-2
+    - LGPL-2.1
+    - MIT
+    - public-domain
+  categories:
+    - sys-apps
+- repo: gentoo
+  srcname: sys-apps/systemd
+  visiblename: sys-apps/systemd
+  version: "262.1"
+  origversion: null
+  status: legacy
+  summary: System and service manager for Linux
+  maintainers:
+    - systemd@gentoo.org
+  licenses:
+    - GPL-2
+    - LGPL-2.1
+    - MIT
+    - public-domain
+  categories:
+    - sys-apps
+- repo: gentoo
+  srcname: sys-apps/systemd
+  visiblename: sys-apps/systemd
+  version: "261.2"
+  origversion: null
+  status: legacy
+  summary: System and service manager for Linux
+  maintainers:
+    - systemd@gentoo.org
+  licenses:
+    - GPL-2
+    - LGPL-2.1
+    - MIT
+    - public-domain
+  categories:
+    - sys-apps
+- repo: gentoo
+  srcname: sys-apps/systemd
+  visiblename: sys-apps/systemd
+  version: "9999"
+  origversion: null
+  status: rolling
   summary: System and service manager for Linux
   maintainers:
     - systemd@gentoo.org
@@ -1339,14 +1349,6 @@
     - public-domain
   categories:
     - sys-apps
-- repo: gnuguix
-  srcname: systemd-documentation
-  binname: systemd-documentation
-  visiblename: systemd-documentation
-  version: "262.2"
-  origversion: null
-  status: outdated
-  summary: Man pages of systemd
 - repo: homebrew
   srcname: systemd
   visiblename: systemd
@@ -1423,9 +1425,9 @@
     - udev-udeb
     - libudev1-udeb
   visiblename: systemd-udeb
-  version: "262"
-  origversion: 262-1
-  status: outdated
+  version: "263"
+  origversion: 263-1
+  status: newest
   maintainers:
     - pkg-systemd-maintainers@lists.alioth.debian.org
     - bluca@debian.org
@@ -1445,17 +1447,6 @@
   licenses:
     - GPL2
     - LGPL2.1
-- repo: manjaro_unstable
-  subrepo: core
-  srcname: systemd
-  binname: systemd-sysvcompat
-  visiblename: systemd-sysvcompat
-  version: "263"
-  origversion: 263-1
-  status: newest
-  summary: sysvinit compat for systemd
-  licenses:
-    - LGPL-2.1-or-later
 - repo: liguros_stable
   srcname: sys-apps/systemd
   visiblename: sys-apps/systemd
@@ -1472,17 +1463,6 @@
     - public-domain
   categories:
     - sys-apps
-- repo: manjaro_unstable
-  subrepo: core
-  srcname: systemd
-  binname: systemd-tests
-  visiblename: systemd-tests
-  version: "263"
-  origversion: 263-1
-  status: newest
-  summary: systemd tests
-  licenses:
-    - LGPL-2.1-or-later
 - repo: liguros_develop
   srcname: sys-apps/systemd-utils
   visiblename: sys-apps/systemd-utils
@@ -1531,19 +1511,6 @@
     - public-domain
   categories:
     - sys-apps
-- repo: manjaro_testing
-  subrepo: core
-  srcname: systemd
-  binname: systemd-libs
-  visiblename: systemd-libs
-  version: "262.3"
-  origversion: 262.3-1
-  status: outdated
-  summary: systemd client libraries
-  licenses:
-    - LGPL-2.1-or-later
-    - CC0-1.0
-    - GPL-2.0-or-later WITH Linux-syscall-note
 - repo: liguros_develop
   srcname: sys-apps/systemd-utils
   visiblename: sys-apps/systemd-utils
@@ -1640,17 +1607,6 @@
     - public-domain
   categories:
     - sys-apps
-- repo: manjaro_unstable
-  subrepo: multilib
-  srcname: lib32-systemd
-  binname: lib32-systemd
-  visiblename: lib32-systemd
-  version: "263"
-  origversion: 263-1
-  status: newest
-  summary: system and service manager (32-bit)
-  licenses:
-    - LGPL-2.1-or-later
 - repo: liguros_develop
   srcname: sys-apps/systemd
   visiblename: sys-apps/systemd
@@ -1826,6 +1782,19 @@
 - repo: manjaro_testing
   subrepo: core
   srcname: systemd
+  binname: systemd-libs
+  visiblename: systemd-libs
+  version: "262.3"
+  origversion: 262.3-1
+  status: outdated
+  summary: systemd client libraries
+  licenses:
+    - LGPL-2.1-or-later
+    - CC0-1.0
+    - GPL-2.0-or-later WITH Linux-syscall-note
+- repo: manjaro_testing
+  subrepo: core
+  srcname: systemd
   binname: systemd-sysvcompat
   visiblename: systemd-sysvcompat
   version: "262.3"
@@ -1834,6 +1803,88 @@
   summary: sysvinit compat for systemd
   licenses:
     - LGPL-2.1-or-later
+- repo: manjaro_unstable
+  subrepo: core
+  srcname: systemd
+  binname: systemd-tests
+  visiblename: systemd-tests
+  version: "263"
+  origversion: 263-1
+  status: newest
+  summary: systemd tests
+  licenses:
+    - LGPL-2.1-or-later
+- repo: manjaro_unstable
+  subrepo: core
+  srcname: systemd
+  binname: systemd-resolvconf
+  visiblename: systemd-resolvconf
+  version: "263"
+  origversion: 263-1
+  status: newest
+  summary: systemd resolvconf replacement (for use with systemd-resolved)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: manjaro_unstable
+  subrepo: core
+  srcname: systemd
+  binname: systemd-libs
+  visiblename: systemd-libs
+  version: "263"
+  origversion: 263-1
+  status: newest
+  summary: systemd client libraries
+  licenses:
+    - LGPL-2.1-or-later
+    - CC0-1.0
+    - GPL-2.0-or-later WITH Linux-syscall-note
+- repo: manjaro_unstable
+  subrepo: core
+  srcname: systemd
+  binname: systemd-sysvcompat
+  visiblename: systemd-sysvcompat
+  version: "263"
+  origversion: 263-1
+  status: newest
+  summary: sysvinit compat for systemd
+  licenses:
+    - LGPL-2.1-or-later
+- repo: manjaro_unstable
+  subrepo: core
+  srcname: systemd
+  binname: systemd
+  visiblename: systemd
+  version: "263"
+  origversion: 263-1
+  status: newest
+  summary: system and service manager
+  licenses:
+    - LGPL-2.1-or-later
+    - CC0-1.0
+    - GPL-2.0-or-later
+    - MIT-0
+- repo: manjaro_unstable
+  subrepo: core
+  srcname: systemd
+  binname: systemd-ukify
+  visiblename: systemd-ukify
+  version: "263"
+  origversion: 263-1
+  status: newest
+  summary: Combine kernel and initrd into a signed Unified Kernel Image
+  licenses:
+    - LGPL-2.1-or-later
+- repo: manjaro_unstable
+  subrepo: multilib
+  srcname: lib32-systemd
+  binname: lib32-systemd
+  visiblename: lib32-systemd
+  version: "263"
+  origversion: 263-1
+  status: newest
+  summary: system and service manager (32-bit)
+  licenses:
+    - LGPL-2.1-or-later
 - repo: nix_stable_26_05
   srcname: systemd
   visiblename: systemd
@@ -2260,6 +2311,33 @@
   categories:
     - linuxKernel
 - repo: nix_stable_26_11
+  srcname: udev
+  visiblename: systemd-minimal-libs
+  version: "262.2"
+  origversion: null
+  status: outdated
+  summary: System and service manager for Linux
+  maintainers:
+    - flokli@flokli.de
+    - nikstur@outlook.com
+    - elvishjerricco@gmail.com
+    - grimmauld@grimmauld.de
+    - aaron@fosslib.net
+    - arian.vanputten@gmail.com
+    - balsoft75@gmail.com
+    - andreas@rammhold.de
+    - pyrox@pyrox.dev
+  licenses:
+    - BSD-2-Clause
+    - BSD-3-Clause
+    - CC0-1.0
+    - LGPL-2.1-or-later
+    - LGPL-2.0-or-later
+    - MIT
+    - MIT-0
+    - OFL-1.1
+    - Public Domain
+- repo: nix_stable_26_11
   srcname: systemd
   visiblename: systemd
   version: "262.2"
@@ -2343,33 +2421,6 @@
 - repo: nix_stable_26_11
   srcname: systemdUkify
   visiblename: systemd
-  version: "262.2"
-  origversion: null
-  status: outdated
-  summary: System and service manager for Linux
-  maintainers:
-    - flokli@flokli.de
-    - nikstur@outlook.com
-    - elvishjerricco@gmail.com
-    - grimmauld@grimmauld.de
-    - aaron@fosslib.net
-    - arian.vanputten@gmail.com
-    - balsoft75@gmail.com
-    - andreas@rammhold.de
-    - pyrox@pyrox.dev
-  licenses:
-    - BSD-2-Clause
-    - BSD-3-Clause
-    - CC0-1.0
-    - LGPL-2.1-or-later
-    - LGPL-2.0-or-later
-    - MIT
-    - MIT-0
-    - OFL-1.1
-    - Public Domain
-- repo: nix_stable_26_11
-  srcname: udev
-  visiblename: systemd-minimal-libs
   version: "262.2"
   origversion: null
   status: outdated
@@ -2539,33 +2590,6 @@
     - Public Domain
   categories:
     - linuxKernel
-- repo: nix_unstable
-  srcname: systemdMinimal
-  visiblename: systemd-minimal
-  version: "262.2"
-  origversion: null
-  status: outdated
-  summary: System and service manager for Linux
-  maintainers:
-    - flokli@flokli.de
-    - nikstur@outlook.com
-    - elvishjerricco@gmail.com
-    - grimmauld@grimmauld.de
-    - aaron@fosslib.net
-    - arian.vanputten@gmail.com
-    - balsoft75@gmail.com
-    - andreas@rammhold.de
-    - pyrox@pyrox.dev
-  licenses:
-    - BSD-2-Clause
-    - BSD-3-Clause
-    - CC0-1.0
-    - LGPL-2.1-or-later
-    - LGPL-2.0-or-later
-    - MIT
-    - MIT-0
-    - OFL-1.1
-    - Public Domain
 - repo: nix_unstable
   srcname: linuxKernel.packages.linux_7_4.systemd
   visiblename: systemd
@@ -2741,6 +2765,33 @@
 - repo: nix_unstable
   srcname: systemdLibs
   visiblename: systemd-minimal-libs
+  version: "262.2"
+  origversion: null
+  status: outdated
+  summary: System and service manager for Linux
+  maintainers:
+    - flokli@flokli.de
+    - nikstur@outlook.com
+    - elvishjerricco@gmail.com
+    - grimmauld@grimmauld.de
+    - aaron@fosslib.net
+    - arian.vanputten@gmail.com
+    - balsoft75@gmail.com
+    - andreas@rammhold.de
+    - pyrox@pyrox.dev
+  licenses:
+    - BSD-2-Clause
+    - BSD-3-Clause
+    - CC0-1.0
+    - LGPL-2.1-or-later
+    - LGPL-2.0-or-later
+    - MIT
+    - MIT-0
+    - OFL-1.1
+    - Public Domain
+- repo: nix_unstable
+  srcname: systemdMinimal
+  visiblename: systemd-minimal
   version: "262.2"
   origversion: null
   status: outdated
@@ -3014,58 +3065,6 @@
   categories:
     - Unspecified
 - repo: parrot
-  subrepo: parrot/main
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-sysv
-    - systemd-container
-    - systemd-journal-remote
-    - systemd-coredump
-    - systemd-timesyncd
-    - systemd-tests
-    - libpam-systemd
-    - libnss-myhostname
-    - libnss-mymachines
-    - libnss-resolve
-    - libnss-systemd
-    - libsystemd0
-    - libsystemd-dev
-    - libsystemd-shared
-    - udev
-    - libudev1
-    - libudev-dev
-    - systemd-standalone-sysusers
-    - systemd-standalone-tmpfiles
-    - systemd-standalone-shutdown
-    - systemd-oomd
-    - systemd-userdbd
-    - systemd-homed
-    - systemd-boot
-    - systemd-boot-tools
-    - systemd-boot-efi
-    - systemd-boot-efi-amd64-signed-template
-    - systemd-boot-efi-arm64-signed-template
-    - systemd-ukify
-    - systemd-resolved
-    - systemd-dev
-    - systemd-repart
-    - systemd-cryptsetup
-  visiblename: systemd
-  version: "257.13"
-  origversion: 257.13-1~deb13u1
-  status: outdated
-  maintainers:
-    - pkg-systemd-maintainers@lists.alioth.debian.org
-    - bluca@debian.org
-    - enr0n@ubuntu.com
-    - fsateler@debian.org
-    - md@linux.it
-    - mpitt@debian.org
-    - sjoerd@debian.org
-  categories:
-    - admin
-- repo: parrot
   subrepo: parrot-updates/main
   srcname: systemd
   binnames:
@@ -3117,6 +3116,66 @@
     - sjoerd@debian.org
   categories:
     - admin
+- repo: parrot
+  subrepo: parrot/main
+  srcname: systemd
+  binnames:
+    - systemd
+    - systemd-sysv
+    - systemd-container
+    - systemd-journal-remote
+    - systemd-coredump
+    - systemd-timesyncd
+    - systemd-tests
+    - libpam-systemd
+    - libnss-myhostname
+    - libnss-mymachines
+    - libnss-resolve
+    - libnss-systemd
+    - libsystemd0
+    - libsystemd-dev
+    - libsystemd-shared
+    - udev
+    - libudev1
+    - libudev-dev
+    - systemd-standalone-sysusers
+    - systemd-standalone-tmpfiles
+    - systemd-standalone-shutdown
+    - systemd-oomd
+    - systemd-userdbd
+    - systemd-homed
+    - systemd-boot
+    - systemd-boot-tools
+    - systemd-boot-efi
+    - systemd-boot-efi-amd64-signed-template
+    - systemd-boot-efi-arm64-signed-template
+    - systemd-ukify
+    - systemd-resolved
+    - systemd-dev
+    - systemd-repart
+    - systemd-cryptsetup
+  visiblename: systemd
+  version: "257.13"
+  origversion: 257.13-1~deb13u1
+  status: outdated
+  maintainers:
+    - pkg-systemd-maintainers@lists.alioth.debian.org
+    - bluca@debian.org
+    - enr0n@ubuntu.com
+    - fsateler@debian.org
+    - md@linux.it
+    - mpitt@debian.org
+    - sjoerd@debian.org
+  categories:
+    - admin
+- repo: ptxdist
+  srcname: systemd
+  visiblename: systemd
+  version: "261.5"
+  origversion: null
+  status: outdated
+  licenses:
+    - GPL-2.0-or-later AND LGPL-2.1-only
 - repo: pureos_landing
   subrepo: landing/main
   srcname: systemd
@@ -3239,19 +3298,6 @@
     - bluca@debian.org
   categories:
     - misc
-- repo: t2
-  srcname: systemd
-  visiblename: systemd
-  version: "263"
-  origversion: null
-  status: newest
-  summary: System and Service Manager
-  maintainers:
-    - rene@exactco.de
-  licenses:
-    - LGPL
-  categories:
-    - base/system
 - repo: solus
   srcname: systemd
   binname: systemd
@@ -3342,48 +3388,45 @@
     - GPL-2.0-or-later
   categories:
     - system.devel
-- repo: vaur
-  srcname: lib32-systemd-git
-  binname: lib32-systemd-git
-  visiblename: lib32-systemd-git
-  version: 258.devel.r78225.3cbf00a30c0
-  origversion: 258.devel.r78225.3cbf00a30c0-1
-  status: rolling
-  summary: system and service manager (32-bit git version)
+- repo: t2
+  srcname: systemd
+  visiblename: systemd
+  version: "263"
+  origversion: null
+  status: newest
+  summary: System and Service Manager
   maintainers:
-    - atsutane@aur
+    - rene@exactco.de
   licenses:
-    - LGPL-2.1-or-later
-- repo: vaur
-  srcname: systemd-remove-birthdate
-  binname: systemd-remove-birthdate
-  visiblename: systemd-remove-birthdate
-  version: "262.3"
-  origversion: 262.3-1
-  status: outdated
-  summary: system and service manager with birthdate functions removed
-  maintainers:
-    - clfarron4@aur
-  licenses:
-    - CC0-1.0
-    - GPL-2.0-or-later
-    - LGPL-2.1-or-later
-    - MIT-0
+    - LGPL
+  categories:
+    - base/system
 - repo: vaur
   srcname: systemd-git
-  binname: systemd-git
-  visiblename: systemd-git
+  binname: systemd-ukify-git
+  visiblename: systemd-ukify-git
   version: 263.devel.r92904.80f70d2af65
   origversion: 263.devel.r92904.80f70d2af65-1
   status: rolling
-  summary: system and service manager (git version)
+  summary: Combine kernel and initrd into a signed Unified Kernel Image (git version)
+  maintainers:
+    - atsutane@aur
+  licenses:
+    - LGPL-2.1-or-later
+- repo: vaur
+  srcname: systemd-git
+  binname: systemd-libs-git
+  visiblename: systemd-libs-git
+  version: 263.devel.r92904.80f70d2af65
+  origversion: 263.devel.r92904.80f70d2af65-1
+  status: rolling
+  summary: systemd client libraries (git version)
   maintainers:
     - atsutane@aur
   licenses:
     - CC0-1.0
-    - GPL-2.0-or-later
+    - GPL-2.0-or-later WITH Linux-syscall-note
     - LGPL-2.1-or-later
-    - MIT-0
 - repo: ubuntu_26_10
   subrepo: stonking/main
   srcname: systemd
@@ -3439,32 +3482,6 @@
     - sjoerd@debian.org
   categories:
     - admin
-- repo: vaur
-  srcname: systemd-remove-birthdate
-  binname: systemd-remove-birthdate-libs
-  visiblename: systemd-remove-birthdate-libs
-  version: "262.3"
-  origversion: 262.3-1
-  status: outdated
-  summary: systemd client libraries with birthdate functions removed
-  maintainers:
-    - clfarron4@aur
-  licenses:
-    - CC0-1.0
-    - GPL-2.0-or-later WITH Linux-syscall-note
-    - LGPL-2.1-or-later
-- repo: vaur
-  srcname: systemd-remove-birthdate
-  binname: systemd-remove-birthdate-resolvconf
-  visiblename: systemd-remove-birthdate-resolvconf
-  version: "262.3"
-  origversion: 262.3-1
-  status: outdated
-  summary: systemd resolvconf replacement with birthdate functions removed (for use with systemd-resolved)
-  maintainers:
-    - clfarron4@aur
-  licenses:
-    - LGPL-2.1-or-later
 - repo: ubuntu_27_04
   subrepo: tenacious/main
   srcname: systemd
@@ -3521,19 +3538,32 @@
   categories:
     - admin
 - repo: vaur
+  srcname: lib32-systemd-git
+  binname: lib32-systemd-git
+  visiblename: lib32-systemd-git
+  version: 258.devel.r78225.3cbf00a30c0
+  origversion: 258.devel.r78225.3cbf00a30c0-1
+  status: rolling
+  summary: system and service manager (32-bit git version)
+  maintainers:
+    - atsutane@aur
+  licenses:
+    - LGPL-2.1-or-later
+- repo: vaur
   srcname: systemd-git
-  binname: systemd-libs-git
-  visiblename: systemd-libs-git
+  binname: systemd-git
+  visiblename: systemd-git
   version: 263.devel.r92904.80f70d2af65
   origversion: 263.devel.r92904.80f70d2af65-1
   status: rolling
-  summary: systemd client libraries (git version)
+  summary: system and service manager (git version)
   maintainers:
     - atsutane@aur
   licenses:
     - CC0-1.0
-    - GPL-2.0-or-later WITH Linux-syscall-note
+    - GPL-2.0-or-later
     - LGPL-2.1-or-later
+    - MIT-0
 - repo: vaur
   srcname: systemd-git
   binname: systemd-resolvconf-git
@@ -3566,18 +3596,6 @@
   origversion: 263.devel.r92904.80f70d2af65-1
   status: rolling
   summary: systemd tests (git version)
-  maintainers:
-    - atsutane@aur
-  licenses:
-    - LGPL-2.1-or-later
-- repo: vaur
-  srcname: systemd-git
-  binname: systemd-ukify-git
-  visiblename: systemd-ukify-git
-  version: 263.devel.r92904.80f70d2af65
-  origversion: 263.devel.r92904.80f70d2af65-1
-  status: rolling
-  summary: Combine kernel and initrd into a signed Unified Kernel Image (git version)
   maintainers:
     - atsutane@aur
   licenses:
@@ -3648,6 +3666,59 @@
   licenses:
     - LGPL-2.1-or-later
 - repo: vaur
+  srcname: systemd-selinux
+  binname: systemd-ukify-selinux
+  visiblename: systemd-ukify-selinux
+  version: "262.2"
+  origversion: 262.2-1
+  status: outdated
+  summary: Combine kernel and initrd into a signed Unified Kernel Image with SELinux support
+  maintainers:
+    - ioonag@aur
+  licenses:
+    - LGPL-2.1-or-later
+- repo: vaur
+  srcname: systemd-remove-birthdate
+  binname: systemd-remove-birthdate
+  visiblename: systemd-remove-birthdate
+  version: "262.3"
+  origversion: 262.3-1
+  status: outdated
+  summary: system and service manager with birthdate functions removed
+  maintainers:
+    - clfarron4@aur
+  licenses:
+    - CC0-1.0
+    - GPL-2.0-or-later
+    - LGPL-2.1-or-later
+    - MIT-0
+- repo: vaur
+  srcname: systemd-remove-birthdate
+  binname: systemd-remove-birthdate-libs
+  visiblename: systemd-remove-birthdate-libs
+  version: "262.3"
+  origversion: 262.3-1
+  status: outdated
+  summary: systemd client libraries with birthdate functions removed
+  maintainers:
+    - clfarron4@aur
+  licenses:
+    - CC0-1.0
+    - GPL-2.0-or-later WITH Linux-syscall-note
+    - LGPL-2.1-or-later
+- repo: vaur
+  srcname: systemd-remove-birthdate
+  binname: systemd-remove-birthdate-resolvconf
+  visiblename: systemd-remove-birthdate-resolvconf
+  version: "262.3"
+  origversion: 262.3-1
+  status: outdated
+  summary: systemd resolvconf replacement with birthdate functions removed (for use with systemd-resolved)
+  maintainers:
+    - clfarron4@aur
+  licenses:
+    - LGPL-2.1-or-later
+- repo: vaur
   srcname: systemd-remove-birthdate
   binname: systemd-remove-birthdate-sysvcompat
   visiblename: systemd-remove-birthdate-sysvcompat
@@ -3700,301 +3771,11 @@
   summary: The systemd System and Service Manager
   maintainers:
     - wonkru-dev@proton.me
-- repo: ubuntu_25_10
-  subrepo: questing-updates/main
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-sysv
-    - systemd-container
-    - systemd-journal-remote
-    - systemd-coredump
-    - systemd-timesyncd
-    - systemd-tests
-    - libpam-systemd
-    - libnss-myhostname
-    - libnss-mymachines
-    - libnss-resolve
-    - libnss-systemd
-    - libsystemd0
-    - libsystemd-dev
-    - libsystemd-shared
-    - udev
-    - libudev1
-    - libudev-dev
-    - systemd-standalone-sysusers
-    - systemd-standalone-tmpfiles
-    - systemd-standalone-shutdown
-    - systemd-oomd
-    - systemd-userdbd
-    - systemd-homed
-    - systemd-boot
-    - systemd-boot-tools
-    - systemd-boot-efi
-    - systemd-ukify
-    - systemd-resolved
-    - systemd-dev
-    - systemd-repart
-    - systemd-cryptsetup
-  visiblename: systemd
-  version: "257.9"
-  origversion: 257.9-0ubuntu2.5
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - bluca@debian.org
-    - enr0n@ubuntu.com
-    - fsateler@debian.org
-    - md@linux.it
-    - mpitt@debian.org
-    - sjoerd@debian.org
-  categories:
-    - admin
-  vulnerable: true
-- repo: ubuntu_25_10
-  subrepo: questing/main
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-sysv
-    - systemd-container
-    - systemd-journal-remote
-    - systemd-coredump
-    - systemd-timesyncd
-    - systemd-tests
-    - libpam-systemd
-    - libnss-myhostname
-    - libnss-mymachines
-    - libnss-resolve
-    - libnss-systemd
-    - libsystemd0
-    - libsystemd-dev
-    - libsystemd-shared
-    - udev
-    - libudev1
-    - libudev-dev
-    - systemd-standalone-sysusers
-    - systemd-standalone-tmpfiles
-    - systemd-standalone-shutdown
-    - systemd-oomd
-    - systemd-userdbd
-    - systemd-homed
-    - systemd-boot
-    - systemd-boot-tools
-    - systemd-boot-efi
-    - systemd-ukify
-    - systemd-resolved
-    - systemd-dev
-    - systemd-repart
-    - systemd-cryptsetup
-  visiblename: systemd
-  version: "257.9"
-  origversion: 257.9-0ubuntu2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - bluca@debian.org
-    - enr0n@ubuntu.com
-    - fsateler@debian.org
-    - md@linux.it
-    - mpitt@debian.org
-    - sjoerd@debian.org
-  categories:
-    - admin
-  vulnerable: true
-- repo: ubuntu_26_04
-  subrepo: resolute-updates/main
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-sysv
-    - systemd-container
-    - systemd-journal-remote
-    - systemd-coredump
-    - systemd-timesyncd
-    - systemd-tests
-    - libpam-systemd
-    - libnss-myhostname
-    - libnss-mymachines
-    - libnss-resolve
-    - libnss-systemd
-    - libsystemd0
-    - libsystemd-dev
-    - libsystemd-shared
-    - udev
-    - libudev1
-    - libudev-dev
-    - systemd-standalone-sysusers
-    - systemd-standalone-tmpfiles
-    - systemd-standalone-shutdown
-    - systemd-oomd
-    - systemd-userdbd
-    - systemd-homed
-    - systemd-boot
-    - systemd-boot-tools
-    - systemd-boot-efi
-    - systemd-ukify
-    - systemd-resolved
-    - systemd-dev
-    - systemd-repart
-    - systemd-cryptsetup
-  visiblename: systemd
-  version: "259.9"
-  origversion: 259.9-0ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - bluca@debian.org
-    - enr0n@ubuntu.com
-    - fsateler@debian.org
-    - md@linux.it
-    - mpitt@debian.org
-    - sjoerd@debian.org
-  categories:
-    - admin
-  vulnerable: true
-- repo: ubuntu_26_04
-  subrepo: resolute/main
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-sysv
-    - systemd-container
-    - systemd-journal-remote
-    - systemd-coredump
-    - systemd-timesyncd
-    - systemd-tests
-    - libpam-systemd
-    - libnss-myhostname
-    - libnss-mymachines
-    - libnss-resolve
-    - libnss-systemd
-    - libsystemd0
-    - libsystemd-dev
-    - libsystemd-shared
-    - udev
-    - libudev1
-    - libudev-dev
-    - systemd-standalone-sysusers
-    - systemd-standalone-tmpfiles
-    - systemd-standalone-shutdown
-    - systemd-oomd
-    - systemd-userdbd
-    - systemd-homed
-    - systemd-boot
-    - systemd-boot-tools
-    - systemd-boot-efi
-    - systemd-ukify
-    - systemd-resolved
-    - systemd-dev
-    - systemd-repart
-    - systemd-cryptsetup
-  visiblename: systemd
-  version: "259.5"
-  origversion: 259.5-0ubuntu3
-  status: legacy
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - bluca@debian.org
-    - enr0n@ubuntu.com
-    - fsateler@debian.org
-    - md@linux.it
-    - mpitt@debian.org
-    - sjoerd@debian.org
-  categories:
-    - admin
-  vulnerable: true
-- repo: xrepo
-  srcname: libsystemd
-  visiblename: libsystemd
-  version: "258.1"
-  origversion: null
-  status: legacy
-  summary: The systemd System and Service Manager.
-  vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: systemd-boot
-  binname: gummiboot
-  visiblename: gummiboot
-  version: "256.6"
-  origversion: "256.6_2"
-  status: outdated
-  summary: Simple UEFI Boot Manager (transitional dummy package)
-  maintainers:
-    - danielmartinez@cock.li
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: systemd-boot
-  binname: gummiboot-efistub
-  visiblename: gummiboot-efistub
-  version: "256.6"
-  origversion: "256.6_2"
-  status: outdated
-  summary: Linux UEFI stub from the gummiboot project (transitional dummy package)
-  maintainers:
-    - danielmartinez@cock.li
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: systemd-boot
-  binname: systemd-boot
-  visiblename: systemd-boot
-  version: "256.6"
-  origversion: "256.6_2"
-  status: outdated
-  summary: Simple UEFI boot manager from systemd
-  maintainers:
-    - danielmartinez@cock.li
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: systemd-boot
-  binname: systemd-boot-efistub
-  visiblename: systemd-boot-efistub
-  version: "256.6"
-  origversion: "256.6_2"
-  status: outdated
-  summary: UEFI stub loader from systemd-boot
-  maintainers:
-    - danielmartinez@cock.li
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: systemd-boot
-  binname: ukify
-  visiblename: ukify
-  version: "256.6"
-  origversion: "256.6_2"
-  status: outdated
-  summary: Unified Kernel Image creation tool from systemd-boot
-  maintainers:
-    - danielmartinez@cock.li
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: xrepo
-  srcname: libsystemd
-  visiblename: libsystemd
-  version: "258"
-  origversion: null
-  status: legacy
-  summary: The systemd System and Service Manager.
-  vulnerable: true
 - repo: amazon_2
   srcname: systemd
   visiblename: systemd
   version: "219"
-  origversion: 219-78.amzn2.0.21
+  origversion: 219-57.amzn2.0.9
   status: outdated
   summary: A System and Service Manager
   licenses:
@@ -4006,82 +3787,7 @@
   srcname: systemd
   visiblename: systemd
   version: "219"
-  origversion: 219-78.amzn2.0.22
-  status: outdated
-  summary: A System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: systemd
-  visiblename: systemd
-  version: "219"
-  origversion: 219-78.amzn2.0.23
-  status: outdated
-  summary: A System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-58.el8_6.8
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-68.el8_7.2
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-74.el8_8.3
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: systemd
-  visiblename: systemd
-  version: "219"
-  origversion: 219-78.amzn2.0.18
-  status: outdated
-  summary: A System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: systemd
-  visiblename: systemd
-  version: "219"
-  origversion: 219-78.amzn2.0.20
+  origversion: 219-57.amzn2.0.8
   status: outdated
   summary: A System and Service Manager
   licenses:
@@ -4129,9 +3835,139 @@
   srcname: systemd
   visiblename: systemd
   version: "219"
-  origversion: 219-78.amzn2.0.24
+  origversion: 219-78.amzn2.0.18
   status: outdated
   summary: A System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-74.el8_8.5
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-41.el8_3.1
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-41.el8_3.2
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-41.el8_3
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-45.el8_4.1
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-45.el8_4.3
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-51.el8_5.3
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-51.el8_5.5
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-58.el8_6.3
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-58.el8_6.4
+  status: outdated
+  summary: System and Service Manager
   licenses:
     - LGPLv2+ and MIT and GPLv2+
   categories:
@@ -4143,6 +3979,19 @@
   visiblename: systemd
   version: "239"
   origversion: 239-58.el8_6.7
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-58.el8_6.8
   status: outdated
   summary: System and Service Manager
   licenses:
@@ -4168,20 +4017,7 @@
   srcname: systemd
   visiblename: systemd
   version: "239"
-  origversion: 239-82.el8_10.1
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-74.el8_8
+  origversion: 239-68.el8_7.2
   status: outdated
   summary: System and Service Manager
   licenses:
@@ -4207,19 +4043,6 @@
   srcname: systemd
   visiblename: systemd
   version: "239"
-  origversion: 239-82.el8
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
   origversion: 239-74.el8_8.2
   status: outdated
   summary: System and Service Manager
@@ -4233,7 +4056,7 @@
   srcname: systemd
   visiblename: systemd
   version: "239"
-  origversion: 239-82.el8_10.2
+  origversion: 239-74.el8_8.3
   status: outdated
   summary: System and Service Manager
   licenses:
@@ -4241,12 +4064,12 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: ubi_8
+- repo: eurolinux_8
   subrepo: baseos
   srcname: systemd
   visiblename: systemd
   version: "239"
-  origversion: 239-82.el8_10.21
+  origversion: 239-74.el8_8
   status: outdated
   summary: System and Service Manager
   licenses:
@@ -4254,39 +4077,26 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: xrepo
-  srcname: libsystemd
-  visiblename: libsystemd
-  version: "258.2"
-  origversion: null
-  status: outdated
-  summary: The systemd System and Service Manager.
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
+- repo: eurolinux_8
+  subrepo: baseos
   srcname: systemd
   visiblename: systemd
   version: "239"
-  origversion: 239-82.el8_10.20
+  origversion: 239-82.el8
   status: outdated
   summary: System and Service Manager
-  maintainers:
-    - packager@almalinux.org
   licenses:
     - LGPLv2+ and MIT and GPLv2+
   categories:
     - Unspecified
   vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
+- repo: amazon_2
   srcname: systemd
   visiblename: systemd
-  version: "239"
-  origversion: 239-82.el8_10.21
+  version: "219"
+  origversion: 219-78.amzn2.0.20
   status: outdated
-  summary: System and Service Manager
-  maintainers:
-    - packager@almalinux.org
+  summary: A System and Service Manager
   licenses:
     - LGPLv2+ and MIT and GPLv2+
   categories:
@@ -4297,52 +4107,7 @@
   srcname: systemd
   visiblename: systemd
   version: "239"
-  origversion: 239-82.el8_10.3
-  status: outdated
-  summary: System and Service Manager
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-82.el8_10.4
-  status: outdated
-  summary: System and Service Manager
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-82.el8_10.5
-  status: outdated
-  summary: System and Service Manager
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-82.el8_10.8
+  origversion: 239-82.el8
   status: outdated
   summary: System and Service Manager
   maintainers:
@@ -4442,18 +4207,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_2
-  srcname: systemd
-  visiblename: systemd
-  version: "219"
-  origversion: 219-57.amzn2.0.7
-  status: outdated
-  summary: A System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: almalinux_8
   subrepo: BaseOS
   srcname: systemd
@@ -4474,11 +4227,98 @@
   srcname: systemd
   visiblename: systemd
   version: "239"
-  origversion: 239-82.el8
+  origversion: 239-82.el8_10.20
   status: outdated
   summary: System and Service Manager
   maintainers:
     - packager@almalinux.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-82.el8_10.21
+  status: outdated
+  summary: System and Service Manager
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-82.el8_10.3
+  status: outdated
+  summary: System and Service Manager
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-82.el8_10.4
+  status: outdated
+  summary: System and Service Manager
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-82.el8_10.5
+  status: outdated
+  summary: System and Service Manager
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-82.el8_10.8
+  status: outdated
+  summary: System and Service Manager
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: systemd
+  visiblename: systemd
+  version: "219"
+  origversion: 219-57.amzn2.0.6
+  status: outdated
+  summary: A System and Service Manager
   licenses:
     - LGPLv2+ and MIT and GPLv2+
   categories:
@@ -4575,6 +4415,30 @@
   summary: System and Service Manager
   maintainers:
     - packager@almalinux.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: systemd
+  visiblename: systemd
+  version: "219"
+  origversion: 219-78.amzn2.0.21
+  status: outdated
+  summary: A System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: systemd
+  visiblename: systemd
+  version: "219"
+  origversion: 219-78.amzn2.0.22
+  status: outdated
+  summary: A System and Service Manager
   licenses:
     - LGPLv2+ and MIT and GPLv2+
   categories:
@@ -4697,30 +4561,6 @@
   licenses:
     - LGPL-2.1-or-later
   vulnerable: true
-- repo: amazon_2
-  srcname: systemd
-  visiblename: systemd
-  version: "219"
-  origversion: 219-57.amzn2.0.8
-  status: outdated
-  summary: A System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: systemd
-  visiblename: systemd
-  version: "219"
-  origversion: 219-57.amzn2.0.9
-  status: outdated
-  summary: A System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: alpine_3_23
   subrepo: main
   srcname: systemd-boot
@@ -4749,12 +4589,35 @@
   licenses:
     - LGPL-2.1-or-later
   vulnerable: true
-- repo: centos_7
-  subrepo: os
+- repo: amazon_2
   srcname: systemd
   visiblename: systemd
   version: "219"
-  origversion: 219-78.el7
+  origversion: 219-78.amzn2.0.23
+  status: outdated
+  summary: A System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: systemd
+  visiblename: systemd
+  version: "219"
+  origversion: 219-57.amzn2.0.7
+  status: outdated
+  summary: A System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: systemd
+  visiblename: systemd
+  version: "219"
+  origversion: 219-78.amzn2.0.24
   status: outdated
   summary: A System and Service Manager
   licenses:
@@ -4902,18 +4765,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_2
-  srcname: systemd
-  visiblename: systemd
-  version: "219"
-  origversion: 219-57.amzn2.0.6
-  status: outdated
-  summary: A System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: aosc
   srcname: app-admin/systemd
   binname: systemd
@@ -5007,6 +4858,29 @@
     - md@linux.it
     - mpitt@debian.org
     - sjoerd@debian.org
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: BaseOS
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-56.el8
+  status: outdated
+  summary: System and Service Manager
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: xrepo
+  srcname: libsystemd
+  visiblename: libsystemd
+  version: "258.1"
+  origversion: null
+  status: legacy
+  summary: The systemd System and Service Manager.
   vulnerable: true
 - repo: apertis_v2025
   subrepo: v2025/target
@@ -5103,6 +4977,19 @@
     - md@linux.it
     - mpitt@debian.org
     - sjoerd@debian.org
+  vulnerable: true
+- repo: centos_7
+  subrepo: os
+  srcname: systemd
+  visiblename: systemd
+  version: "219"
+  origversion: 219-78.el7
+  status: outdated
+  summary: A System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: centos_7
   subrepo: updates
@@ -5323,21 +5210,6 @@
   visiblename: systemd
   version: "239"
   origversion: 239-55.el8
-  status: outdated
-  summary: System and Service Manager
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: BaseOS
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-56.el8
   status: outdated
   summary: System and Service Manager
   maintainers:
@@ -5647,6 +5519,30 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: chimera
+  subrepo: main
+  srcname: systemd-boot
+  binname: systemd-boot-efi-man
+  visiblename: systemd-boot-efi-man
+  version: "256.11"
+  origversion: 256.11-r6
+  status: outdated
+  summary: UEFI boot manager (EFI binaries) (manual pages)
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: chimera
+  subrepo: main
+  srcname: systemd-boot
+  binname: systemd-boot-man
+  visiblename: systemd-boot-man
+  version: "256.11"
+  origversion: 256.11-r6
+  status: outdated
+  summary: UEFI boot manager (manual pages)
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
 - repo: centos_stream_9
   subrepo: BaseOS
   srcname: systemd
@@ -5679,13 +5575,6 @@
     - LGPLv2+ and MIT and GPLv2+
   categories:
     - Unspecified
-  vulnerable: true
-- repo: conancenter
-  srcname: libsystemd
-  visiblename: libsystemd
-  version: "255"
-  origversion: null
-  status: legacy
   vulnerable: true
 - repo: centos_stream_9
   subrepo: BaseOS
@@ -6007,30 +5896,6 @@
 - repo: chimera
   subrepo: main
   srcname: systemd-boot
-  binname: systemd-boot-efi-man
-  visiblename: systemd-boot-efi-man
-  version: "256.11"
-  origversion: 256.11-r6
-  status: outdated
-  summary: UEFI boot manager (EFI binaries) (manual pages)
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: chimera
-  subrepo: main
-  srcname: systemd-boot
-  binname: systemd-boot-man
-  visiblename: systemd-boot-man
-  version: "256.11"
-  origversion: 256.11-r6
-  status: outdated
-  summary: UEFI boot manager (manual pages)
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: chimera
-  subrepo: main
-  srcname: systemd-boot
   binname: systemd-boot-ukify
   visiblename: systemd-boot-ukify
   version: "256.11"
@@ -6078,18 +5943,12 @@
   origversion: null
   status: legacy
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-45.el8_4.1
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
+- repo: conancenter
+  srcname: libsystemd
+  visiblename: libsystemd
+  version: "255"
+  origversion: null
+  status: legacy
   vulnerable: true
 - repo: conancenter
   srcname: libsystemd
@@ -6179,6 +6038,34 @@
   categories:
     - admin
   vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: systemd
+  binnames:
+    - systemd
+    - systemd-libs
+    - systemd-pam
+    - systemd-rpm-macros
+    - systemd-devel
+    - systemd-udev
+    - systemd-container
+    - systemd-journal-remote
+    - systemd-resolved
+    - systemd-oomd
+    - systemd-standalone-tmpfiles
+    - systemd-standalone-sysusers
+    - systemd-debuginfo
+    - systemd-debugsource
+  visiblename: systemd
+  version: "250"
+  origversion: 250-11.el9
+  status: legacy
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: debian_11
   subrepo: bullseye-security/main
   srcname: systemd
@@ -6215,34 +6102,6 @@
     - sjoerd@debian.org
   categories:
     - admin
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-libs
-    - systemd-pam
-    - systemd-rpm-macros
-    - systemd-devel
-    - systemd-udev
-    - systemd-container
-    - systemd-journal-remote
-    - systemd-resolved
-    - systemd-oomd
-    - systemd-standalone-tmpfiles
-    - systemd-standalone-sysusers
-    - systemd-debuginfo
-    - systemd-debugsource
-  visiblename: systemd
-  version: "250"
-  origversion: 250-4.el9
-  status: legacy
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: debian_12
   subrepo: bookworm/main
@@ -6291,45 +6150,6 @@
   categories:
     - admin
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-45.el8_4.3
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-51.el8_5.3
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-51.el8_5.5
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: debian_12
   subrepo: bookworm-security/main
   srcname: systemd
@@ -6376,6 +6196,67 @@
     - sjoerd@debian.org
   categories:
     - admin
+  vulnerable: true
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: systemd-udeb
+  binnames:
+    - udev-udeb
+    - libudev1-udeb
+  visiblename: systemd-udeb
+  version: "260"
+  origversion: 260-2
+  status: legacy
+  maintainers:
+    - pkg-systemd-maintainers@lists.alioth.debian.org
+    - bluca@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-82.el8_10.1
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: epel_9
+  srcname: systemd-extras
+  binnames:
+    - systemd-networkd
+    - systemd-timesyncd
+    - systemd-extras-debuginfo
+    - systemd-extras-debugsource
+  visiblename: systemd-extras
+  version: "253.34"
+  origversion: 253.34-1.el9
+  status: outdated
+  summary: System and Service Manager (optional components)
+  licenses:
+    - LGPL-2.1-or-later AND MIT AND GPL-2.0-or-later
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: rocky_8
+  subrepo: BaseOS
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-82.el8_10.5
+  status: outdated
+  summary: System and Service Manager
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: debian_12_backports
   subrepo: bookworm-backports/main
@@ -6441,53 +6322,45 @@
   categories:
     - misc
   vulnerable: true
-- repo: debian_14
-  subrepo: forky/main
-  srcname: systemd-udeb
-  binnames:
-    - udev-udeb
-    - libudev1-udeb
-  visiblename: systemd-udeb
-  version: "257.4"
-  origversion: 257.4-1
-  status: legacy
-  maintainers:
-    - pkg-systemd-maintainers@lists.alioth.debian.org
-    - bluca@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_14
-  subrepo: forky/main
-  srcname: systemd-udeb
-  binnames:
-    - udev-udeb
-    - libudev1-udeb
-  visiblename: systemd-udeb
-  version: "260"
-  origversion: 260-2
-  status: legacy
-  maintainers:
-    - pkg-systemd-maintainers@lists.alioth.debian.org
-    - bluca@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
+- repo: devuan_4_0
+  subrepo: chimaera/main
   srcname: systemd
+  binnames:
+    - systemd
+    - systemd-sysv
+    - systemd-container
+    - systemd-journal-remote
+    - systemd-coredump
+    - systemd-timesyncd
+    - systemd-tests
+    - libpam-systemd
+    - libnss-myhostname
+    - libnss-mymachines
+    - libnss-resolve
+    - libnss-systemd
+    - libsystemd0
+    - libsystemd-dev
+    - udev
+    - libudev1
+    - libudev-dev
+    - udev-udeb
+    - libudev1-udeb
   visiblename: systemd
-  version: "239"
-  origversion: 239-58.el8_6.3
+  version: "247.3"
+  origversion: 247.3-7+deb11u5
   status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
+  maintainers:
+    - pkg-systemd-maintainers@lists.alioth.debian.org
+    - biebl@debian.org
+    - fsateler@debian.org
+    - md@linux.it
+    - mpitt@debian.org
+    - sjoerd@debian.org
   categories:
-    - Unspecified
+    - admin
   vulnerable: true
-- repo: debian_unstable
-  subrepo: sid/main
+- repo: debian_14
+  subrepo: forky/main
   srcname: systemd-udeb
   binnames:
     - udev-udeb
@@ -6502,8 +6375,8 @@
   categories:
     - misc
   vulnerable: true
-- repo: debian_unstable
-  subrepo: sid/main
+- repo: debian_14
+  subrepo: forky/main
   srcname: systemd-udeb
   binnames:
     - udev-udeb
@@ -6511,6 +6384,22 @@
   visiblename: systemd-udeb
   version: "260"
   origversion: 260-2
+  status: legacy
+  maintainers:
+    - pkg-systemd-maintainers@lists.alioth.debian.org
+    - bluca@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: systemd-udeb
+  binnames:
+    - udev-udeb
+    - libudev1-udeb
+  visiblename: systemd-udeb
+  version: "257.4"
+  origversion: 257.4-1
   status: legacy
   maintainers:
     - pkg-systemd-maintainers@lists.alioth.debian.org
@@ -6601,56 +6490,6 @@
     - sjoerd@debian.org
   categories:
     - admin
-  vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-sysv
-    - systemd-container
-    - systemd-journal-remote
-    - systemd-coredump
-    - systemd-timesyncd
-    - systemd-tests
-    - libpam-systemd
-    - libnss-myhostname
-    - libnss-mymachines
-    - libnss-resolve
-    - libnss-systemd
-    - libsystemd0
-    - libsystemd-dev
-    - udev
-    - libudev1
-    - libudev-dev
-    - udev-udeb
-    - libudev1-udeb
-  visiblename: systemd
-  version: "247.3"
-  origversion: 247.3-7+deb11u5
-  status: outdated
-  maintainers:
-    - pkg-systemd-maintainers@lists.alioth.debian.org
-    - biebl@debian.org
-    - fsateler@debian.org
-    - md@linux.it
-    - mpitt@debian.org
-    - sjoerd@debian.org
-  categories:
-    - admin
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-58.el8_6.4
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: distri
   srcname: systemd
@@ -6757,20 +6596,44 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: epel_9
-  srcname: systemd-extras
+- repo: freebsd
+  srcname: devel/linux-c7-systemd-libs
+  binname: linux-c7-systemd-libs
+  visiblename: devel/linux-c7-systemd-libs
+  version: "219"
+  origversion: "219_14"
+  status: legacy
+  summary: Libraries for accessing systemd (Linux CentOS 7.9.2009)
+  maintainers:
+    - emulation@freebsd.org
+  categories:
+    - devel
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: systemd
   binnames:
-    - systemd-networkd
-    - systemd-timesyncd
-    - systemd-extras-debuginfo
-    - systemd-extras-debugsource
-  visiblename: systemd-extras
-  version: "253.34"
-  origversion: 253.34-1.el9
-  status: outdated
-  summary: System and Service Manager (optional components)
+    - systemd
+    - systemd-libs
+    - systemd-pam
+    - systemd-rpm-macros
+    - systemd-devel
+    - systemd-udev
+    - systemd-container
+    - systemd-journal-remote
+    - systemd-resolved
+    - systemd-oomd
+    - systemd-standalone-tmpfiles
+    - systemd-standalone-sysusers
+    - systemd-debuginfo
+    - systemd-debugsource
+  visiblename: systemd
+  version: "249"
+  origversion: 249-9.el9
+  status: legacy
+  summary: System and Service Manager
   licenses:
-    - LGPL-2.1-or-later AND MIT AND GPL-2.0-or-later
+    - LGPLv2+ and MIT and GPLv2+
   categories:
     - Unspecified
   vulnerable: true
@@ -6832,107 +6695,12 @@
     - Unspecified
   vulnerable: true
 - repo: eurolinux_8
-  subrepo: appstream
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-74.el8_8.5
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
   subrepo: baseos
   srcname: systemd
   visiblename: systemd
   version: "239"
-  origversion: 239-41.el8_3.1
+  origversion: 239-82.el8_10.2
   status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-41.el8_3.2
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-41.el8_3
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-libs
-    - systemd-pam
-    - systemd-rpm-macros
-    - systemd-devel
-    - systemd-udev
-    - systemd-container
-    - systemd-journal-remote
-    - systemd-resolved
-    - systemd-oomd
-    - systemd-standalone-tmpfiles
-    - systemd-standalone-sysusers
-    - systemd-debuginfo
-    - systemd-debugsource
-  visiblename: systemd
-  version: "249"
-  origversion: 249-9.el9
-  status: legacy
-  summary: System and Service Manager
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-libs
-    - systemd-pam
-    - systemd-rpm-macros
-    - systemd-devel
-    - systemd-udev
-    - systemd-container
-    - systemd-journal-remote
-    - systemd-resolved
-    - systemd-oomd
-    - systemd-standalone-tmpfiles
-    - systemd-standalone-sysusers
-    - systemd-debuginfo
-    - systemd-debugsource
-  visiblename: systemd
-  version: "250"
-  origversion: 250-11.el9
-  status: legacy
   summary: System and Service Manager
   licenses:
     - LGPLv2+ and MIT and GPLv2+
@@ -7044,6 +6812,34 @@
   visiblename: systemd
   version: "250"
   origversion: 250-3.el9
+  status: legacy
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: systemd
+  binnames:
+    - systemd
+    - systemd-libs
+    - systemd-pam
+    - systemd-rpm-macros
+    - systemd-devel
+    - systemd-udev
+    - systemd-container
+    - systemd-journal-remote
+    - systemd-resolved
+    - systemd-oomd
+    - systemd-standalone-tmpfiles
+    - systemd-standalone-sysusers
+    - systemd-debuginfo
+    - systemd-debugsource
+  visiblename: systemd
+  version: "250"
+  origversion: 250-4.el9
   status: legacy
   summary: System and Service Manager
   licenses:
@@ -7582,23 +7378,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: liguros_stable
-  srcname: sys-apps/systemd
-  visiblename: sys-apps/systemd
-  version: "256.17"
-  origversion: null
-  status: legacy
-  summary: System and service manager for Linux
-  maintainers:
-    - systemd@gentoo.org
-  licenses:
-    - GPL-2
-    - LGPL-2.1
-    - MIT
-    - public-domain
-  categories:
-    - sys-apps
-  vulnerable: true
 - repo: fedora_43
   subrepo: updates
   srcname: systemd
@@ -7705,19 +7484,6 @@
     - Unspecified
   vulnerable: true
 - repo: freebsd
-  srcname: devel/linux-c7-systemd-libs
-  binname: linux-c7-systemd-libs
-  visiblename: devel/linux-c7-systemd-libs
-  version: "219"
-  origversion: "219_14"
-  status: legacy
-  summary: Libraries for accessing systemd (Linux CentOS 7.9.2009)
-  maintainers:
-    - emulation@freebsd.org
-  categories:
-    - devel
-  vulnerable: true
-- repo: freebsd
   srcname: devel/linux-rl9-systemd-libs
   binname: linux-rl9-systemd-libs
   visiblename: devel/linux-rl9-systemd-libs
@@ -7756,6 +7522,18 @@
   summary: System and Service Manager
   licenses:
     - GNU General Public License version 2, GNU General Public License version 2
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp3
+  srcname: systemd
+  visiblename: systemd
+  version: "243"
+  origversion: 243-49.oe1
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - MIT and LGPLv2+ and GPLv2+
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: liguros_stable
   srcname: sys-apps/systemd
@@ -7843,6 +7621,39 @@
     - sys-apps
   vulnerable: true
 - repo: liguros_stable
+  srcname: sys-apps/systemd
+  visiblename: sys-apps/systemd
+  version: "257.9"
+  origversion: null
+  status: outdated
+  summary: System and service manager for Linux
+  maintainers:
+    - systemd@gentoo.org
+  licenses:
+    - GPL-2
+    - LGPL-2.1
+    - MIT
+    - public-domain
+  categories:
+    - sys-apps
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: systemd-udeb
+  binnames:
+    - udev-udeb
+    - libudev1-udeb
+  visiblename: systemd-udeb
+  version: "257.4"
+  origversion: 257.4-1
+  status: outdated
+  maintainers:
+    - pkg-systemd-maintainers@lists.alioth.debian.org
+    - bluca@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: liguros_stable
   srcname: sys-apps/systemd-utils
   visiblename: sys-apps/systemd-utils
   version: "256.12"
@@ -7911,6 +7722,23 @@
     - sys-apps
   vulnerable: true
 - repo: liguros_stable
+  srcname: sys-apps/systemd
+  visiblename: sys-apps/systemd
+  version: "256.17"
+  origversion: null
+  status: legacy
+  summary: System and service manager for Linux
+  maintainers:
+    - systemd@gentoo.org
+  licenses:
+    - GPL-2
+    - LGPL-2.1
+    - MIT
+    - public-domain
+  categories:
+    - sys-apps
+  vulnerable: true
+- repo: liguros_stable
   srcname: sys-apps/systemd-utils
   visiblename: sys-apps/systemd-utils
   version: "256.17"
@@ -7968,23 +7796,6 @@
   origversion: null
   status: legacy
   summary: Utilities split out from systemd for OpenRC users
-  maintainers:
-    - systemd@gentoo.org
-  licenses:
-    - GPL-2
-    - LGPL-2.1
-    - MIT
-    - public-domain
-  categories:
-    - sys-apps
-  vulnerable: true
-- repo: liguros_stable
-  srcname: sys-apps/systemd
-  visiblename: sys-apps/systemd
-  version: "257.9"
-  origversion: null
-  status: outdated
-  summary: System and service manager for Linux
   maintainers:
     - systemd@gentoo.org
   licenses:
@@ -8196,44 +8007,6 @@
     - sjoerd@debian.org
   categories:
     - admin
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: systemdUkify
-  visiblename: systemd
-  version: "258.7"
-  origversion: null
-  status: outdated
-  summary: System and service manager for Linux
-  maintainers:
-    - flokli@flokli.de
-    - nikstur@outlook.com
-    - elvishjerricco@gmail.com
-    - soeren@benjos.de
-    - aaron@fosslib.net
-    - arian.vanputten@gmail.com
-  licenses:
-    - BSD-2-Clause
-    - BSD-3-Clause
-    - CC0-1.0
-    - LGPL-2.1-or-later
-    - LGPL-2.0-or-later
-    - MIT
-    - MIT-0
-    - OFL-1.1
-    - Public Domain
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: systemd
-  visiblename: systemd
-  version: "249.17"
-  origversion: 249.17-150400.8.46.1
-  status: outdated
-  summary: A System and Session Manager
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: mx_23
   subrepo: main
@@ -8609,55 +8382,41 @@
     - OFL-1.1
     - Public Domain
   vulnerable: true
+- repo: nix_stable_25_11
+  srcname: systemdUkify
+  visiblename: systemd
+  version: "258.7"
+  origversion: null
+  status: outdated
+  summary: System and service manager for Linux
+  maintainers:
+    - flokli@flokli.de
+    - nikstur@outlook.com
+    - elvishjerricco@gmail.com
+    - soeren@benjos.de
+    - aaron@fosslib.net
+    - arian.vanputten@gmail.com
+  licenses:
+    - BSD-2-Clause
+    - BSD-3-Clause
+    - CC0-1.0
+    - LGPL-2.1-or-later
+    - LGPL-2.0-or-later
+    - MIT
+    - MIT-0
+    - OFL-1.1
+    - Public Domain
+  vulnerable: true
 - repo: opensuse_leap_15_6
-  subrepo: main/oss
+  subrepo: updates/sle
   srcname: systemd
   visiblename: systemd
-  version: "254.10"
-  origversion: 254.10-150600.2.3
+  version: "254.18"
+  origversion: 254.18-150600.4.15.10
   status: legacy
   summary: A System and Session Manager
   licenses:
     - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_24_09
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-devel
-    - systemd-libs
-    - systemd-udev
-    - systemd-container
-    - systemd-resolved
-    - systemd-nspawn
-    - systemd-networkd
-    - systemd-timesyncd
-    - systemd-pam
-    - systemd-cryptsetup
-    - systemd-help
-    - systemd-debuginfo
-    - systemd-debugsource
-  visiblename: systemd
-  version: "255"
-  origversion: 255-21.oe2409
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - MIT and LGPLv2+ and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp3
-  srcname: systemd
-  visiblename: systemd
-  version: "243"
-  origversion: 243-49.oe1
-  status: outdated
-  summary: System and Service Manager
-  licenses:
-    - MIT and LGPLv2+ and GPLv2+
   categories:
     - Unspecified
   vulnerable: true
@@ -8670,6 +8429,58 @@
   summary: System and Service Manager
   licenses:
     - MIT and LGPLv2+ and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: systemd
+  visiblename: systemd
+  version: "254.27"
+  origversion: 254.27-150600.4.55.1
+  status: outdated
+  summary: A System and Session Manager
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: systemd
+  visiblename: systemd
+  version: "254.13"
+  origversion: 254.13-150600.4.5.1
+  status: legacy
+  summary: A System and Session Manager
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: systemd
+  visiblename: systemd
+  version: "254.27"
+  origversion: 254.27-150600.4.62.1
+  status: outdated
+  summary: A System and Session Manager
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: systemd
+  visiblename: systemd
+  version: "254.15"
+  origversion: 254.15-150600.4.8.1
+  status: legacy
+  summary: A System and Session Manager
+  licenses:
+    - LGPL-2.1-or-later
   categories:
     - Unspecified
   vulnerable: true
@@ -8779,6 +8590,33 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: openeuler_24_09
+  srcname: systemd
+  binnames:
+    - systemd
+    - systemd-devel
+    - systemd-libs
+    - systemd-udev
+    - systemd-container
+    - systemd-resolved
+    - systemd-nspawn
+    - systemd-networkd
+    - systemd-timesyncd
+    - systemd-pam
+    - systemd-cryptsetup
+    - systemd-help
+    - systemd-debuginfo
+    - systemd-debugsource
+  visiblename: systemd
+  version: "255"
+  origversion: 255-21.oe2409
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - MIT and LGPLv2+ and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: openeuler_25_03
   srcname: systemd
   binnames:
@@ -8806,6 +8644,22 @@
     - LGPL-2.1-or-later AND MIT AND GPL-2.0-or-later
   categories:
     - Unspecified
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
+  srcname: systemd-udeb
+  binnames:
+    - udev-udeb
+    - libudev1-udeb
+  visiblename: systemd-udeb
+  version: "257.4"
+  origversion: 257.4-1
+  status: outdated
+  maintainers:
+    - pkg-systemd-maintainers@lists.alioth.debian.org
+    - bluca@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: openkylin_1_0
   subrepo: yangtze/main
@@ -9155,18 +9009,49 @@
   categories:
     - admin
   vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
+- repo: pld
   srcname: systemd
   visiblename: systemd
-  version: "254.23"
-  origversion: 254.23-150600.4.25.1
-  status: legacy
-  summary: A System and Session Manager
-  licenses:
-    - LGPL-2.1-or-later
+  version: "259.10"
+  origversion: 259.10-2
+  status: outdated
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: systemd
+  binnames:
+    - libnss-myhostname
+    - libnss-mymachines
+    - libnss-resolve
+    - libnss-systemd
+    - libpam-systemd
+    - libsystemd-dev
+    - libsystemd0
+    - libudev-dev
+    - libudev1
+    - libudev1-udeb
+    - systemd
+    - systemd-container
+    - systemd-coredump
+    - systemd-journal-remote
+    - systemd-sysv
+    - systemd-tests
+    - systemd-timesyncd
+    - udev
+    - udev-udeb
+  visiblename: systemd
+  version: "247.3"
+  origversion: 247.3-7+deb11u5
+  status: outdated
+  maintainers:
+    - pkg-systemd-maintainers@lists.alioth.debian.org
+    - biebl@debian.org
+    - fsateler@debian.org
+    - md@linux.it
+    - mpitt@debian.org
+    - sjoerd@debian.org
   categories:
-    - Unspecified
+    - admin
   vulnerable: true
 - repo: openmandriva_6_0
   subrepo: main/release
@@ -9300,13 +9185,13 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: opensuse_leap_15_6
+- repo: opensuse_leap_15_5
   subrepo: updates/sle
   srcname: systemd
   visiblename: systemd
-  version: "254.13"
-  origversion: 254.13-150600.4.5.1
-  status: legacy
+  version: "249.17"
+  origversion: 249.17-150400.8.46.1
+  status: outdated
   summary: A System and Session Manager
   licenses:
     - LGPL-2.1-or-later
@@ -9314,24 +9199,11 @@
     - Unspecified
   vulnerable: true
 - repo: opensuse_leap_15_6
-  subrepo: updates/sle
+  subrepo: main/oss
   srcname: systemd
   visiblename: systemd
-  version: "254.15"
-  origversion: 254.15-150600.4.8.1
-  status: legacy
-  summary: A System and Session Manager
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: systemd
-  visiblename: systemd
-  version: "254.18"
-  origversion: 254.18-150600.4.15.10
+  version: "254.10"
+  origversion: 254.10-150600.2.3
   status: legacy
   summary: A System and Session Manager
   licenses:
@@ -9365,12 +9237,18 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: pld
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
   srcname: systemd
   visiblename: systemd
-  version: "259.10"
-  origversion: 259.10-2
-  status: outdated
+  version: "254.23"
+  origversion: 254.23-150600.4.25.1
+  status: legacy
+  summary: A System and Session Manager
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: opensuse_leap_15_6
   subrepo: updates/sle
@@ -9437,38 +9315,12 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: systemd
-  visiblename: systemd
-  version: "254.27"
-  origversion: 254.27-150600.4.55.1
-  status: outdated
-  summary: A System and Session Manager
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: systemd
-  visiblename: systemd
-  version: "254.27"
-  origversion: 254.27-150600.4.62.1
-  status: outdated
-  summary: A System and Session Manager
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: rocky_8
   subrepo: BaseOS
   srcname: systemd
   visiblename: systemd
   version: "239"
-  origversion: 239-82.el8_10.13
+  origversion: 239-82.el8_10.16
   status: outdated
   summary: System and Service Manager
   maintainers:
@@ -9552,75 +9404,6 @@
   categories:
     - admin
   vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: systemd-udeb
-  binnames:
-    - udev-udeb
-    - libudev1-udeb
-  visiblename: systemd-udeb
-  version: "257.4"
-  origversion: 257.4-1
-  status: outdated
-  maintainers:
-    - pkg-systemd-maintainers@lists.alioth.debian.org
-    - bluca@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: systemd-udeb
-  binnames:
-    - udev-udeb
-    - libudev1-udeb
-  visiblename: systemd-udeb
-  version: "257.4"
-  origversion: 257.4-1
-  status: outdated
-  maintainers:
-    - pkg-systemd-maintainers@lists.alioth.debian.org
-    - bluca@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: systemd
-  binnames:
-    - libnss-myhostname
-    - libnss-mymachines
-    - libnss-resolve
-    - libnss-systemd
-    - libpam-systemd
-    - libsystemd-dev
-    - libsystemd0
-    - libudev-dev
-    - libudev1
-    - libudev1-udeb
-    - systemd
-    - systemd-container
-    - systemd-coredump
-    - systemd-journal-remote
-    - systemd-sysv
-    - systemd-tests
-    - systemd-timesyncd
-    - udev
-    - udev-udeb
-  visiblename: systemd
-  version: "247.3"
-  origversion: 247.3-7+deb11u5
-  status: outdated
-  maintainers:
-    - pkg-systemd-maintainers@lists.alioth.debian.org
-    - biebl@debian.org
-    - fsateler@debian.org
-    - md@linux.it
-    - mpitt@debian.org
-    - sjoerd@debian.org
-  categories:
-    - admin
-  vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium-updates/main
   srcname: systemd
@@ -9657,6 +9440,21 @@
     - sjoerd@debian.org
   categories:
     - admin
+  vulnerable: true
+- repo: rocky_8
+  subrepo: BaseOS
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-82.el8_10.17
+  status: outdated
+  summary: System and Service Manager
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: pureos_landing
   subrepo: landing/main
@@ -9825,37 +9623,22 @@
   srcname: systemd
   visiblename: systemd
   version: "239"
+  origversion: 239-82.el8_10.13
+  status: outdated
+  summary: System and Service Manager
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: rocky_8
+  subrepo: BaseOS
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
   origversion: 239-82.el8_10.15
-  status: outdated
-  summary: System and Service Manager
-  maintainers:
-    - infrastructure@rockylinux.org
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: rocky_8
-  subrepo: BaseOS
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-82.el8_10.16
-  status: outdated
-  summary: System and Service Manager
-  maintainers:
-    - infrastructure@rockylinux.org
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: rocky_8
-  subrepo: BaseOS
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-82.el8_10.17
   status: outdated
   summary: System and Service Manager
   maintainers:
@@ -9946,21 +9729,6 @@
   visiblename: systemd
   version: "239"
   origversion: 239-82.el8_10.4
-  status: outdated
-  summary: System and Service Manager
-  maintainers:
-    - infrastructure@rockylinux.org
-  licenses:
-    - LGPLv2+ and MIT and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: rocky_8
-  subrepo: BaseOS
-  srcname: systemd
-  visiblename: systemd
-  version: "239"
-  origversion: 239-82.el8_10.5
   status: outdated
   summary: System and Service Manager
   maintainers:
@@ -10136,11 +9904,11 @@
     - systemd-debugsource
   visiblename: systemd
   version: "256.17"
-  origversion: 256.17-10
+  origversion: 256.17-11
   status: outdated
   summary: A System and Session Manager
   maintainers:
-    - victorr2007@yandex.ru
+    - i.gaptrakhmanov@rosa.ru
   licenses:
     - LGPLv2.1+
   categories:
@@ -10156,6 +9924,19 @@
     - fallback-mnt-spack@repology
   licenses:
     - GPL-2.0-only
+  vulnerable: true
+- repo: ubi_8
+  subrepo: baseos
+  srcname: systemd
+  visiblename: systemd
+  version: "239"
+  origversion: 239-82.el8_10.21
+  status: outdated
+  summary: System and Service Manager
+  licenses:
+    - LGPLv2+ and MIT and GPLv2+
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty-updates/main
@@ -10299,6 +10080,20 @@
   categories:
     - admin
   vulnerable: true
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: systemd-boot
+  binname: systemd-boot
+  visiblename: systemd-boot
+  version: "256.6"
+  origversion: "256.6_2"
+  status: outdated
+  summary: Simple UEFI boot manager from systemd
+  maintainers:
+    - danielmartinez@cock.li
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic/main
   srcname: systemd
@@ -10370,43 +10165,6 @@
     - admin
   vulnerable: true
 - repo: ubuntu_20_04
-  subrepo: focal-updates/main
-  srcname: systemd
-  binnames:
-    - systemd
-    - systemd-sysv
-    - systemd-container
-    - systemd-journal-remote
-    - systemd-coredump
-    - systemd-timesyncd
-    - systemd-tests
-    - libpam-systemd
-    - libnss-myhostname
-    - libnss-mymachines
-    - libnss-resolve
-    - libnss-systemd
-    - libsystemd0
-    - libsystemd-dev
-    - udev
-    - libudev1
-    - libudev-dev
-    - udev-udeb
-    - libudev1-udeb
-  visiblename: systemd
-  version: "245.4"
-  origversion: 245.4-4ubuntu3.24
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - biebl@debian.org
-    - fsateler@debian.org
-    - md@linux.it
-    - mpitt@debian.org
-    - sjoerd@debian.org
-  categories:
-    - admin
-  vulnerable: true
-- repo: ubuntu_20_04
   subrepo: focal/main
   srcname: systemd
   binnames:
@@ -10443,8 +10201,8 @@
   categories:
     - admin
   vulnerable: true
-- repo: ubuntu_22_04
-  subrepo: jammy/main
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
   srcname: systemd
   binnames:
     - systemd
@@ -10466,12 +10224,9 @@
     - libudev-dev
     - udev-udeb
     - libudev1-udeb
-    - systemd-standalone-sysusers
-    - systemd-standalone-tmpfiles
-    - systemd-oomd
   visiblename: systemd
-  version: "249.11"
-  origversion: 249.11-0ubuntu3
+  version: "245.4"
+  origversion: 245.4-4ubuntu3.24
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -10513,6 +10268,46 @@
   visiblename: systemd
   version: "249.11"
   origversion: 249.11-0ubuntu3.23
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - biebl@debian.org
+    - fsateler@debian.org
+    - md@linux.it
+    - mpitt@debian.org
+    - sjoerd@debian.org
+  categories:
+    - admin
+  vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy/main
+  srcname: systemd
+  binnames:
+    - systemd
+    - systemd-sysv
+    - systemd-container
+    - systemd-journal-remote
+    - systemd-coredump
+    - systemd-timesyncd
+    - systemd-tests
+    - libpam-systemd
+    - libnss-myhostname
+    - libnss-mymachines
+    - libnss-resolve
+    - libnss-systemd
+    - libsystemd0
+    - libsystemd-dev
+    - udev
+    - libudev1
+    - libudev-dev
+    - udev-udeb
+    - libudev1-udeb
+    - systemd-standalone-sysusers
+    - systemd-standalone-tmpfiles
+    - systemd-oomd
+  visiblename: systemd
+  version: "249.11"
+  origversion: 249.11-0ubuntu3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -10622,6 +10417,34 @@
   categories:
     - admin
   vulnerable: true
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: systemd-boot
+  binname: systemd-boot-efistub
+  visiblename: systemd-boot-efistub
+  version: "256.6"
+  origversion: "256.6_2"
+  status: outdated
+  summary: UEFI stub loader from systemd-boot
+  maintainers:
+    - danielmartinez@cock.li
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: systemd-boot
+  binname: ukify
+  visiblename: ukify
+  version: "256.6"
+  origversion: "256.6_2"
+  status: outdated
+  summary: Unified Kernel Image creation tool from systemd-boot
+  maintainers:
+    - danielmartinez@cock.li
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
 - repo: ubuntu_25_04
   subrepo: plucky-updates/main
   srcname: systemd
@@ -10719,4 +10542,252 @@
     - sjoerd@debian.org
   categories:
     - admin
+  vulnerable: true
+- repo: ubuntu_25_10
+  subrepo: questing-updates/main
+  srcname: systemd
+  binnames:
+    - systemd
+    - systemd-sysv
+    - systemd-container
+    - systemd-journal-remote
+    - systemd-coredump
+    - systemd-timesyncd
+    - systemd-tests
+    - libpam-systemd
+    - libnss-myhostname
+    - libnss-mymachines
+    - libnss-resolve
+    - libnss-systemd
+    - libsystemd0
+    - libsystemd-dev
+    - libsystemd-shared
+    - udev
+    - libudev1
+    - libudev-dev
+    - systemd-standalone-sysusers
+    - systemd-standalone-tmpfiles
+    - systemd-standalone-shutdown
+    - systemd-oomd
+    - systemd-userdbd
+    - systemd-homed
+    - systemd-boot
+    - systemd-boot-tools
+    - systemd-boot-efi
+    - systemd-ukify
+    - systemd-resolved
+    - systemd-dev
+    - systemd-repart
+    - systemd-cryptsetup
+  visiblename: systemd
+  version: "257.9"
+  origversion: 257.9-0ubuntu2.5
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - bluca@debian.org
+    - enr0n@ubuntu.com
+    - fsateler@debian.org
+    - md@linux.it
+    - mpitt@debian.org
+    - sjoerd@debian.org
+  categories:
+    - admin
+  vulnerable: true
+- repo: xrepo
+  srcname: libsystemd
+  visiblename: libsystemd
+  version: "258.2"
+  origversion: null
+  status: outdated
+  summary: The systemd System and Service Manager.
+  vulnerable: true
+- repo: ubuntu_25_10
+  subrepo: questing/main
+  srcname: systemd
+  binnames:
+    - systemd
+    - systemd-sysv
+    - systemd-container
+    - systemd-journal-remote
+    - systemd-coredump
+    - systemd-timesyncd
+    - systemd-tests
+    - libpam-systemd
+    - libnss-myhostname
+    - libnss-mymachines
+    - libnss-resolve
+    - libnss-systemd
+    - libsystemd0
+    - libsystemd-dev
+    - libsystemd-shared
+    - udev
+    - libudev1
+    - libudev-dev
+    - systemd-standalone-sysusers
+    - systemd-standalone-tmpfiles
+    - systemd-standalone-shutdown
+    - systemd-oomd
+    - systemd-userdbd
+    - systemd-homed
+    - systemd-boot
+    - systemd-boot-tools
+    - systemd-boot-efi
+    - systemd-ukify
+    - systemd-resolved
+    - systemd-dev
+    - systemd-repart
+    - systemd-cryptsetup
+  visiblename: systemd
+  version: "257.9"
+  origversion: 257.9-0ubuntu2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - bluca@debian.org
+    - enr0n@ubuntu.com
+    - fsateler@debian.org
+    - md@linux.it
+    - mpitt@debian.org
+    - sjoerd@debian.org
+  categories:
+    - admin
+  vulnerable: true
+- repo: ubuntu_26_04
+  subrepo: resolute-updates/main
+  srcname: systemd
+  binnames:
+    - systemd
+    - systemd-sysv
+    - systemd-container
+    - systemd-journal-remote
+    - systemd-coredump
+    - systemd-timesyncd
+    - systemd-tests
+    - libpam-systemd
+    - libnss-myhostname
+    - libnss-mymachines
+    - libnss-resolve
+    - libnss-systemd
+    - libsystemd0
+    - libsystemd-dev
+    - libsystemd-shared
+    - udev
+    - libudev1
+    - libudev-dev
+    - systemd-standalone-sysusers
+    - systemd-standalone-tmpfiles
+    - systemd-standalone-shutdown
+    - systemd-oomd
+    - systemd-userdbd
+    - systemd-homed
+    - systemd-boot
+    - systemd-boot-tools
+    - systemd-boot-efi
+    - systemd-ukify
+    - systemd-resolved
+    - systemd-dev
+    - systemd-repart
+    - systemd-cryptsetup
+  visiblename: systemd
+  version: "259.9"
+  origversion: 259.9-0ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - bluca@debian.org
+    - enr0n@ubuntu.com
+    - fsateler@debian.org
+    - md@linux.it
+    - mpitt@debian.org
+    - sjoerd@debian.org
+  categories:
+    - admin
+  vulnerable: true
+- repo: ubuntu_26_04
+  subrepo: resolute/main
+  srcname: systemd
+  binnames:
+    - systemd
+    - systemd-sysv
+    - systemd-container
+    - systemd-journal-remote
+    - systemd-coredump
+    - systemd-timesyncd
+    - systemd-tests
+    - libpam-systemd
+    - libnss-myhostname
+    - libnss-mymachines
+    - libnss-resolve
+    - libnss-systemd
+    - libsystemd0
+    - libsystemd-dev
+    - libsystemd-shared
+    - udev
+    - libudev1
+    - libudev-dev
+    - systemd-standalone-sysusers
+    - systemd-standalone-tmpfiles
+    - systemd-standalone-shutdown
+    - systemd-oomd
+    - systemd-userdbd
+    - systemd-homed
+    - systemd-boot
+    - systemd-boot-tools
+    - systemd-boot-efi
+    - systemd-ukify
+    - systemd-resolved
+    - systemd-dev
+    - systemd-repart
+    - systemd-cryptsetup
+  visiblename: systemd
+  version: "259.5"
+  origversion: 259.5-0ubuntu3
+  status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - bluca@debian.org
+    - enr0n@ubuntu.com
+    - fsateler@debian.org
+    - md@linux.it
+    - mpitt@debian.org
+    - sjoerd@debian.org
+  categories:
+    - admin
+  vulnerable: true
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: systemd-boot
+  binname: gummiboot
+  visiblename: gummiboot
+  version: "256.6"
+  origversion: "256.6_2"
+  status: outdated
+  summary: Simple UEFI Boot Manager (transitional dummy package)
+  maintainers:
+    - danielmartinez@cock.li
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: systemd-boot
+  binname: gummiboot-efistub
+  visiblename: gummiboot-efistub
+  version: "256.6"
+  origversion: "256.6_2"
+  status: outdated
+  summary: Linux UEFI stub from the gummiboot project (transitional dummy package)
+  maintainers:
+    - danielmartinez@cock.li
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: xrepo
+  srcname: libsystemd
+  visiblename: libsystemd
+  version: "258"
+  origversion: null
+  status: legacy
+  summary: The systemd System and Service Manager.
   vulnerable: true
