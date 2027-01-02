@@ -2,31 +2,31 @@ about:
   description: "The systemd System and Service Manager "
   license: GPL-2.0
   homepage: https://systemd.io
-  head: 08a20da
+  head: d8a261f
   archived: false
   latestVersion: "v259.12"
   latestRelease: "v259.12"
   latestPrerelease: "v263-rc3"
-  collectedAt: 2027-01-01T07:31:01Z
+  collectedAt: 2027-01-02T06:59:49Z
 timeline:
   created: 2015-03-25
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-20
   lastRelease: 2026-12-20
   lastPrerelease: 2026-12-11
 popularity:
-  star: 17190
+  star: 17194
   watcher: 340
-  fork: 4999
+  fork: 5000
   release: 180
-  contributor: 2767
-  pullRequest: 30559
-  issue: 14945
+  contributor: 2770
+  pullRequest: 30583
+  issue: 14948
 language:
-  C: 49298080
-  Shell: 3987086
+  C: 49294214
+  Shell: 3987493
   Python: 2414955
-  Meson: 607010
+  Meson: 607151
   Rust: 231932
   SmPL: 34574
   HTML: 23536
@@ -38,85 +38,85 @@ language:
   Linker Script: 525
   GDB: 92
   sed: 72
-totalBytes: 56639391
+totalBytes: 56636073
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 7
-    mergedPR: 266
-    openPR: 117
-    closedIssue: 40
-    openIssue: 67
-    commit: 659
+    mergedPR: 263
+    openPR: 115
+    closedIssue: 42
+    openIssue: 65
+    commit: 690
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 12
-    mergedPR: 637
-    openPR: 211
-    closedIssue: 92
-    openIssue: 121
-    commit: 1921
+    mergedPR: 638
+    openPR: 219
+    closedIssue: 94
+    openIssue: 120
+    commit: 1952
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 17
-    mergedPR: 1045
-    openPR: 261
-    closedIssue: 136
+    mergedPR: 1048
+    openPR: 269
+    closedIssue: 138
     openIssue: 159
-    commit: 3427
+    commit: 3458
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 29
-    mergedPR: 1710
-    openPR: 346
-    closedIssue: 286
+    mergedPR: 1712
+    openPR: 355
+    closedIssue: 284
     openIssue: 271
-    commit: 5273
+    commit: 5304
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 59
-    mergedPR: 3397
-    openPR: 418
+    mergedPR: 3409
+    openPR: 428
     closedIssue: 611
-    openIssue: 490
-    commit: 9855
+    openIssue: 491
+    commit: 9886
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 85
-    mergedPR: 5999
-    openPR: 489
-    closedIssue: 1476
+    mergedPR: 6013
+    openPR: 499
+    closedIssue: 1478
     openIssue: 929
-    commit: 17287
+    commit: 17303
 total:
   release: 180
-  mergedPR: 26187
-  openPR: 641
-  closedIssue: 12036
-  openIssue: 2909
-  commit: 95981
+  mergedPR: 26201
+  openPR: 651
+  closedIssue: 12038
+  openIssue: 2910
+  commit: 96012
 ---
 path: /home/runner/.x-repo/github.com/systemd/systemd
-collectedAt: 2027-01-01T07:32:30Z
+collectedAt: 2027-01-02T07:01:31Z
 loc:
   C:
-    code: 842994
-    comments: 62953
-    blanks: 228138
-    files: 2015
+    code: 842784
+    comments: 62977
+    blanks: 228141
+    files: 2016
   Xml:
-    code: 147050
-    comments: 2490
-    blanks: 24213
+    code: 147075
+    comments: 2479
+    blanks: 24204
     files: 509
   CHeader:
-    code: 82136
-    comments: 32776
-    blanks: 20313
+    code: 82163
+    comments: 32778
+    blanks: 20318
     files: 1504
   Sh:
-    code: 65265
-    comments: 11819
+    code: 65269
+    comments: 11820
     blanks: 14185
     files: 466
   Python:
@@ -125,7 +125,7 @@ loc:
     blanks: 4787
     files: 72
   Meson:
-    code: 16310
+    code: 16314
     comments: 875
     blanks: 1524
     files: 244
@@ -201,38 +201,38 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 17022
-    blanks: 4325
-    files: 99
+    comments: 18448
+    blanks: 4621
+    files: 100
   Text:
     code: 0
     comments: 285683
     blanks: 55900
     files: 50
 total:
-  code: 1225052
-  comments: 420551
-  blanks: 358773
-  files: 5669
+  code: 1224902
+  comments: 421993
+  blanks: 359068
+  files: 5671
 ---
-date: "2026-12-31T18:03:10Z"
+date: "2027-01-02T01:07:40Z"
 repo:
   name: github.com/systemd/systemd
-  commit: 08a20da6fb2d027663ef779d2d37f4aaa3a32cb2
+  commit: d8a261f82ee80243b02e002be9dde549003f4742
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 8.6
 checks:
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 11 issue activity found in the last 90 days -- score normalized to 10
+    details: null
   - name: Dependency-Update-Tool
     score: 10
     reason: update tool detected
     details:
       - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
-  - name: Code-Review
-    score: 10
-    reason: all changesets reviewed
-    details: null
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -241,18 +241,18 @@ checks:
       - 'Info: Found linked content: docs/SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: docs/SECURITY.md:1'
       - 'Info: Found text in security policy: docs/SECURITY.md:1'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Maintained
+  - name: Dangerous-Workflow
     score: 10
-    reason: 30 commit(s) and 8 issue activity found in the last 90 days -- score normalized to 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Code-Review
+    score: 10
+    reason: all changesets reviewed
     details: null
   - name: Token-Permissions
     score: 9
@@ -277,6 +277,12 @@ checks:
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecards.yml:20'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/semcode.yml:35'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/unit-tests.yml:38'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE.GPL2:0'
+      - 'Info: FSF or OSI recognized license: GNU General Public License v2.0: LICENSE.GPL2:0'
   - name: CII-Best-Practices
     score: 5
     reason: 'badge detected: Passing'
@@ -290,6 +296,10 @@ checks:
       - 'Warn: binary detected: test/fuzz/fuzz-pe-binary/zero-padding:1'
       - 'Warn: binary detected: test/fuzz/fuzz-pe-binary/zero-padding-dtb:1'
       - 'Warn: binary detected: test/fuzz/fuzz-pe-binary/zero-padding-uname:1'
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
+    details: null
   - name: Vulnerabilities
     score: 10
     reason: 0 existing vulnerabilities detected
@@ -359,26 +369,6 @@ checks:
       - 'Info: CLibFuzzer integration found: src/udev/fuzz-udev-rules.c:12'
       - 'Info: CLibFuzzer integration found: src/udev/net/fuzz-link-parser.c:9'
       - 'Info: CLibFuzzer integration found: src/xdg-autostart-generator/fuzz-xdg-desktop.c:12'
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
-  - name: Branch-Protection
-    score: 3
-    reason: branch protection is not maximal on development and all release branches
-    details:
-      - 'Info: ''allow deletion'' disabled on branch ''main'''
-      - 'Info: ''force pushes'' disabled on branch ''main'''
-      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''main'''
-      - 'Warn: could not determine whether codeowners review is allowed'
-      - 'Warn: no status checks found to merge onto branch ''main'''
-      - 'Warn: PRs are not required to make changes on branch ''main''; or we don''t have data to detect it.If you think it might be the latter, make sure to run Scorecard with a PAT or use Repo Rules (that are always public) instead of Branch Protection settings'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE.GPL2:0'
-      - 'Info: FSF or OSI recognized license: GNU General Public License v2.0: LICENSE.GPL2:0'
   - name: Pinned-Dependencies
     score: 8
     reason: dependency not pinned by hash detected -- score normalized to 8
@@ -404,9 +394,19 @@ checks:
       - 'Info:  30 out of  32 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:  12 out of  14 third-party GitHubAction dependencies pinned'
       - 'Info:   3 out of   4 pipCommand dependencies pinned'
+  - name: Branch-Protection
+    score: 3
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Info: ''allow deletion'' disabled on branch ''main'''
+      - 'Info: ''force pushes'' disabled on branch ''main'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''main'''
+      - 'Warn: could not determine whether codeowners review is allowed'
+      - 'Warn: no status checks found to merge onto branch ''main'''
+      - 'Warn: PRs are not required to make changes on branch ''main''; or we don''t have data to detect it.If you think it might be the latter, make sure to run Scorecard with a PAT or use Repo Rules (that are always public) instead of Branch Protection settings'
   - name: CI-Tests
     score: 10
-    reason: 21 out of 21 merged PRs checked by a CI test -- score normalized to 10
+    reason: 13 out of 13 merged PRs checked by a CI test -- score normalized to 10
     details: null
   - name: Contributors
     score: 10
